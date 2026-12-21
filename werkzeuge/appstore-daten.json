@@ -1,0 +1,943 @@
+{
+ "6811330537": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/61/6b/34/616b34ea-914e-633a-a6ab-a9f4c5da96de/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-10T13:16:20Z",
+  "description": "FairMix macht aus einer Namensliste faire Gruppen und Mannschaften – schnell, nachvollziehbar und ohne Diskussionen. Für die Schule ebenso wie für Training, Verein und Freizeit.\n\nFür alle, die regelmäßig einteilen: Lehrkräfte und Kursleitende, Trainerinnen und Trainer, Leitungen von Jugend- und Ferienfreizeiten, Ehrenamtliche im Verein oder Teamverantwortliche im Betrieb.\n\nNEU: SPORT UND MANNSCHAFTEN\nIm Einsatzbereich „Sport“ verwalten Sie Ihren Kader mit Anwesenheit. Weisen Sie Positionen zu (Tor, Abwehr, Mittelfeld, Angriff) – FairMix verteilt Torhüter und Positionen gleichmäßig auf die Teams. Geben Sie jedem Team eine Leibchenfarbe, speichern Sie bis zu zehn Aufstellungen je Kader und ordnen Sie Nachzügler mit einem Fingertipp passend zu. Der Intervalltimer zählt Belastung, Pause und Runden im Präsentationsmodus.\n\nGRUPPEN BILDEN\nVon Hand zusammenstellen oder automatisch erzeugen – nach Anzahl der Gruppen oder nach Gruppengröße. Personen lassen sich verschieben, tauschen und sortieren, jeder Schritt ist rückgängig zu machen.\n\nFAIR HEISST: MIT GEDÄCHTNIS\nFairMix merkt sich, wer zuletzt mit wem zusammen war, und meidet Wiederholungen. Beim Ziehen einzelner Namen merkt es sich, wer schon dran war – so wird niemand übergangen.\n\nREGELN UND STUFEN\nLegen Sie fest, wer immer und wer nie zusammen landen soll. Über Stufen entstehen gemischte oder gleichstarke Gruppen.\n\nNAMEN ZIEHEN\nGlücksrad oder Namensband: Wer kommt als Nächstes dran, wer übernimmt die Aufgabe?\n\nGRUPPENPUZZLE UND ROLLEN\nThemen eingeben genügt: FairMix bildet Stamm- und Expertengruppen. Rollenkarten wie Moderator oder Zeitwächter geben jedem eine klare Aufgabe.\n\nFÜR BEAMER UND WHITEBOARD\nDer Präsentationsmodus zeigt die Einteilung in großer Schrift, mit Uhr. Jede Einteilung lässt sich als Bild oder Text teilen.\n\nKOSTENLOS UND PRO\nKostenlos: Namen und Kader verwalten, Anwesenheit, Namen ziehen, Gruppen und Teams von Hand oder automatisch bilden, verschieben und tauschen, Präsentationsmodus mit einfacher Uhr, Export als Bild, Text und Sicherungsdatei.\nMit FairMix Pro (einmaliger In-App-Kauf, kein Abo): Rollen, Regeln, Stufen, fixierte Personen, Partnerhistorie, Gruppenpuzzle, Aufgaben beim Ziehen, mehrere Klassen, Import von Sicherungen sowie alle Sportfunktionen (Positionen, Leibchenfarben, gespeicherte Aufstellungen, Nachzügler, Intervalltimer).\nSie haben FairMix bereits gekauft? Dann bleibt die Vollversion automatisch freigeschaltet. Falls nicht: „Käufe wiederherstellen“ unter „Über FairMix“.\n\nOHNE KONTO, OHNE TRACKING\nDie Einteilung funktioniert offline. Keine Anmeldung, keine Werbung, kein Tracking. Alle Namen bleiben auf Ihrem Gerät.",
+  "fileSizeBytes": "2364416",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Produktivität"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/95/d9/9895d9cd-75fd-4c3e-75ef-b57033dc59eb/01-schule-0-start.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/e4/58/30e45821-c1c8-6026-2025-0ac75361852e/02-schule-1-gruppen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/38/ce/6438ce60-7bdb-0d9a-c103-9542152da7a7/03-schule-2-gluecksrad.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/f0/1d/d8f01d73-9866-c70f-66e3-614a1ea19778/04-schule-3-puzzle-stamm.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/1a/67/441a6792-342e-6dee-203a-f35f16179599/05-schule-9-praesentation.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/dc/11/c1dc1169-a8c8-4e7c-f905-44799a3e8209/06-schule-5-regeln.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cb/c5/c2/cbc5c261-232c-b8c7-bfab-a8d0d0160504/07-schule-6-rollen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2a/6e/17/2a6e1763-5da1-a80b-51c9-a62374bb03ed/08-sport-teams-positionen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3b/fa/f8/3bfaf8f5-3863-e414-9bd3-a292eacc128b/09-sport-intervalltimer.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/87/46/998746b0-b591-c12e-706f-28601f812c47/10-sport-kader.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "16.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/8d/1b/ed8d1b3c-0301-da3d-4b12-fb541ce181e6/9-praesentation.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/b8/38/13b83879-2e7f-967d-25a2-a096ea2365c0/4-puzzle-experten.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/dc/9e/69dc9e11-37d6-a118-8448-6c54c342d2f3/6-rollen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/dd/ba/e4ddba1a-0f7c-e653-dc41-c03b4bf649c9/8-uhr.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/f7/1b/a8f71b0c-3699-1850-bf46-016c43827f29/5-regeln.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/2a/a3/a02aa3b8-d115-38d0-cc14-3cdda5d86c2f/0-start.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/9d/4d/c29d4dd8-4fc1-2f23-3ccc-8467621715a3/3-puzzle-stamm.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c9/1b/3b/c91b3b83-5f13-7a23-9f29-5bd5158c3746/7-namen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/69/79/6b6979ea-5872-7b95-4200-4bfc3058deb5/1-gruppen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/07/bc/9c07bc0c-aad9-45c4-7504-6f4dc3ddd75f/2-gluecksrad.png/320x480bb.jpg"
+  ],
+  "trackId": 6811330537,
+  "trackName": "FairMix – Gruppen & Teams",
+  "version": "2.1.0"
+ },
+ "6816954592": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/50/96/b5509645-4a63-7afe-e760-819db1b262f9/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-10-08T07:42:35Z",
+  "description": "TacticBoard ist die digitale Taktiktafel für Trainerinnen und Trainer – für Fußball, Basketball, Handball, Volleyball und Eishockey.\n\nAUFSTELLEN\nSpieler und Gegner mit einem Tipp aufs Feld setzen, mit Nummer oder Namen beschriften und frei verschieben. Dazu Ball, Tore, Hütchen, Plättchen, Stangen, Leiter und Dummys – alles, was im Training auf dem Platz steht.\n\nSPIELZÜGE ZEICHNEN\nLaufwege und Pässe als Pfeile einzeichnen, gerade oder geschwungen, durchgezogen oder gestrichelt. Freihand-Zeichnen für alles Weitere.\n\nANIMIEREN\nPfeilen eine Reihenfolge und ein Tempo geben und den Spielzug abspielen lassen – Schritt für Schritt oder als Endlosschleife. So verstehen Spieler Abläufe, statt sie nur erklärt zu bekommen.\n\nSPEICHERN UND TEILEN\nTaktiken speichern, als Datei exportieren und auf anderen Geräten importieren. Als Bild oder animiertes GIF direkt an Mannschaft oder Co-Trainer schicken.\n\nOFFLINE UND PRIVAT\nKein Konto, keine Werbung, keine Datenerfassung. Alle Taktiken bleiben auf deinem Gerät. TacticBoard funktioniert auch ohne Internet – in der Halle genauso wie auf dem Platz.\n\nFür iPhone und iPad, auf Deutsch und Englisch.",
+  "fileSizeBytes": "2086912",
+  "formattedPrice": "0,99 €",
+  "genres": [
+   "Sport"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/83/4e/fe/834efea6-8c16-861d-f9cc-cd41d721e966/01_Aufstellung_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ba/9f/6f/ba9f6fbb-f44f-254f-66b2-91b246539831/02_Kader_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/87/27/358727bd-8949-9c2e-0a28-934c822011dd/10_Geraete_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/9f/ea/9e9fead0-ff86-feb9-42d7-9bd7606d0157/07_Tore_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/fe/2e/67fe2ebd-01c6-1810-7e67-0d6d219c989e/03_Kinderfussball_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/9c/a1/109ca135-5349-20d4-3b12-98a8f3735306/04_Parcours_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/da/92/41da9260-beac-c6aa-df40-cbe2afb6cbfb/05_Flanke_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/17/ed/4a17ed21-9d43-a395-b84a-569a3f78fab2/07_Animation_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/4a/72/4d4a72f0-6b46-a0b6-acb2-e4686905397b/09_Basketball_de.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/c1/4c/f6c14c13-8bfc-467a-0d03-368ca84cbd2e/06_Handball_de.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/9c/4b/a79c4b40-c238-7139-a9fc-35d617e62739/01_Aufstellung_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2f/e6/23/2fe62348-ae73-3761-1861-8140b1ed75e0/02_Sportarten_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/77/91/f3779175-3aba-4893-9058-fa580ab1e9de/03_Kader_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/f5/a7/4ff5a799-3424-5051-2b68-6b1b81400da3/04_Geraete_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/6a/b7/4e6ab79b-8087-56c9-31cf-159b28eec0b9/05_Tore_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0a/13/70/0a13706f-5a00-016f-60ec-b20d93970097/06_Basketball_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/1a/a5/ce1aa521-bd69-28d9-8427-4288f2484885/07_Taktik_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/98/75/af9875d1-9e19-7c8b-9dd5-71fedd9a8f75/08_Parcours_de.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/70/55/597055f7-2269-89ff-e314-3c9545cf6d22/09_Animation_de.png/320x480bb.jpg"
+  ],
+  "trackId": 6816954592,
+  "trackName": "TacticBoard - Taktiktafel",
+  "version": "2.4.0"
+ },
+ "6818996972": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bb/e3/e9/bbe3e93a-cbb6-9689-af2f-b211f3fbae46/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-01T07:36:43Z",
+  "description": "FairSeat verbindet Sitzplan und Notenbuch: Du bewertest Mitarbeit dort, wo deine Schülerinnen und Schüler sitzen – mit einem Tippen auf den Platz. Alles bleibt auf deinem Gerät, ohne Konto und ohne Cloud.\n\nBEWERTEN DIREKT IM SITZPLAN\n• Platz antippen, Note, Punkte oder Smiley wählen – fertig\n• Klassenarbeiten mit Notenschlüssel, eigene Kategorien und Gewichtung je Fach\n• Noten 1–6, Punkte 0–15, Drittelnoten, Prozent oder eigene Skalen\n• „Wie berechnet?“ zeigt jede Note nachvollziehbar mit allen Zwischenschritten\n• Zeugnisnote festlegen und Notenliste für die Konferenz als PDF oder Excel\n• Kriterienraster mit Erwartungshorizont und Rückmeldebogen je Schüler\n\nSELBSTEINSCHÄTZUNG DER SCHÜLER\n• Die Klasse schätzt sich selbst ein, deine Bewertung bleibt verborgen\n• Beide Einschätzungen stehen danach nebeneinander – ideal fürs Gespräch\n• Anonyme Feedback-Zielscheibe für Rückmeldungen zum Unterricht\n\nSITZPLÄNE, DIE ZUR KLASSE PASSEN\n• Räume einmal einrichten: Tafel, Tür, Fenster, PC-Plätze\n• Vorlagen für Reihen, Tischgruppen, U-Form und Kreis\n• Automatisch setzen mit Regeln (nie zusammen / unbedingt zusammen) und Sitzwünschen\n• Neue Nachbarschaften bei jedem Mischen, Klassenarbeits-Sitzordnung A/B\n• Namen aus Excel oder CSV übernehmen, Gruppen aus FairMix importieren\n\nDEIN SCHULALLTAG AN EINEM ORT\n• Stundenplan mit A/B-Wochen, Ausfall, Ferien und Terminen\n• Kursheft, Anwesenheit und Fehlzeiten je Fach\n• Unterrichtsreihen planen – die Themen verteilen sich auf die nächsten Stunden\n• Abhak- und Strichlisten, Zufallsauswahl, großer Timer für den Beamer\n• Gesprächsblatt mit Noten, Fehlzeiten und Beobachtungen als PDF\n\nDATENSCHUTZ ZUERST\n• Läuft vollständig offline, keine Anmeldung, kein Tracking\n• Optionale Sperre für Noten und Beobachtungen per Face ID, Touch ID oder Geräte-PIN\n• Verschlüsselte Sicherung und Übertragung auf ein anderes Gerät\n• Abgleich zwischen Geräten über deinen Schulserver (WebDAV), Ende-zu-Ende verschlüsselt\n\nKOSTENLOS AUSPROBIEREN\nAlle Funktionen sind für eine Klasse kostenlos. Die Vollversion schaltet beliebig viele Klassen frei – einmaliger Kauf, kein Abo, keine Werbung.\n\nHinweis: Bitte kläre mit deiner Schulleitung, ob du Schülerdaten auf einem privaten Gerät verarbeiten darfst.",
+  "fileSizeBytes": "2319360",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Produktivität"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/2f/b4/8a2fb4aa-e57f-0e05-6613-f213471211a7/1-start.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/33/65/733365ff-e63a-f6a8-dcce-05e188cd7133/3-neuer-sitzplan.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/25/66/10256656-a76b-13c7-85a7-25ec8dc32469/4-sitzplan-gruppen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/6e/18/fe6e1884-6be9-f10a-52ea-5b55b467dfb8/5-bewertungen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/04/3b/c3043bd5-28fe-627d-940f-36b1d7985188/6-unterricht.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/5f/46/6a5f4687-f6bb-0a58-ddce-f55b4d9c8e32/7-abhaken.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/74/16/a37416fe-07a2-e8c9-f5fb-8a5f4bb9a7a8/8-stundenplan.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/e8/14/96e814a6-0092-9d65-f2ac-c2f0d06090cb/1-start.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/0b/b7/910bb7a8-7553-8f38-4607-d8fa15e20a9a/1-start.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/44/6a/2e446a53-645c-81bf-7b65-7c0d04e604df/2-namen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/aa/6f/8baa6fac-e6e2-627a-9813-212b74f1c617/3-neuer-sitzplan.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/1d/a6/e41da617-47aa-1a62-46a7-dcbef3fd8c63/4-sitzplan-gruppen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/9b/67/7e9b671c-1331-46fb-d1ae-da4b326e8bd3/5-bewertungen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/47/d4/5e47d40c-f1eb-ca29-1c48-8642b58a884e/6-unterricht.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/f6/0d/b0f60d9f-4a26-e14b-8eeb-c06f720b5e30/7-abhaken.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/f2/77/cff2776f-daa4-d718-9035-d263a07862cd/8-stundenplan.png/320x480bb.jpg"
+  ],
+  "trackId": 6818996972,
+  "trackName": "FairSeat – Sitzplan & Noten",
+  "version": "2.1.1"
+ },
+ "6821381619": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9a/bc/a8/9abca89a-c4c1-c886-6734-d534e58e423a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "9+",
+  "currentVersionReleaseDate": "2026-10-18T11:06:46Z",
+  "description": "Der finstere Fürst Null hat Zahlenland ins Chaos gestürzt! Hilf Prinzessin Mathilda und dem tapferen Ninja, das Königreich zu retten – mit der Kraft der Mathematik.\n\nMathWarrior ist ein Lernspiel für die Grundschule, in dem Kinder Kopfrechnen üben, ohne es als Üben zu empfinden. Jede richtig gelöste Aufgabe ist ein Treffer gegen ein Monster. Wer schnell und sicher rechnet, kommt weiter.\n\nSO FUNKTIONIERT'S\n- Eine Aufgabe erscheint, die Zeit läuft – Ergebnis eintippen und zuschlagen\n- Zehn Gegner pro Welt, am Ende wartet ein Bossgegner\n- Bei einer falschen Antwort gibt es die Lösung zu sehen – so lernt man aus Fehlern\n- 15 Welten: vom Wald über das Piratenschiff und Weltall bis zum Vulkan\n- Das große Finale: der Endkampf gegen Fürst Null\n\nFÜR JEDE KLASSENSTUFE DAS PASSENDE NIVEAU\nKlasse 1/2:\n- Plus und Minus im Zahlenraum bis 10, 20 und 100\n- Zehnerübergang, Verdoppeln und Halbieren, Ergänzen\n- Einmaleins und Division als Umkehraufgabe\n\nKlasse 3/4:\n- Halbschriftliches Rechnen im Zahlenraum bis 1000 und darüber hinaus\n- Runden auf Zehner, Hunderter und Tausender\n- Einmaleins mit Zehnern und Hundertern, schwierigere Divisionen\n- Mehrschrittige Aufgaben und „Punkt vor Strich“\n\nDie Aufgaben werden von Welt zu Welt anspruchsvoller und orientieren sich an den Inhalten des Mathematikunterrichts der Grundschule.\n\nMOTIVATION, DIE DRANBLEIBEN LÄSST\n- Münzen sammeln und neue Outfits für den Ninja freischalten\n- Hilfsmittel einsetzen: Bombe, Schild, Sanduhr und Extraleben\n- Jeden Tag das Glücksrad drehen und Gratis-Belohnungen sichern\n- Eigene Highscores knacken\n- Nach dem Sieg über Fürst Null geht es im Wächter-Modus endlos weiter\n\nFÜR ELTERN: SICHER UND OHNE HINTERGEDANKEN\n- Komplett kostenlos\n- Keine Werbung\n- Keine In-App-Käufe\n- Keine Datenerhebung, kein Konto, keine Anmeldung\n- Funktioniert vollständig offline\n- Verweise nach außen sind durch eine Rechenaufgabe für Erwachsene geschützt\n\nMathWarrior wird von einem Mathematik-Lehrerausbilder in seiner Freizeit entwickelt – mit dem Ziel, dass Kinder Freude am Rechnen haben.\n\nSchnapp dir dein Schwert aus Zahlen und werde zum MathWarrior!",
+  "fileSizeBytes": "5810176",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Spiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/42/de/51/42de51de-f63b-c97a-5157-8dda0eff6569/05_start.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/c3/b9/adc3b9cb-3d54-808e-d004-709b4feb81de/06_shop.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/5c/04/5f5c0444-7300-7ef2-d2ff-bd8ed4ba8ae4/08_eis.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/9c/c2/fa9cc286-a4c3-db16-92f0-d2e102e7046c/02_weltall.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/a0/94/0aa094b3-a072-4946-3ec1-fdf07cabe08a/03_tiefsee.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/7f/b4/437fb433-a66e-3ef7-f479-58e56f6c9bea/04_boss.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e4/50/d4/e450d484-3a27-d39c-4cb3-77f65bfbd4c5/07_pirat.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4f/ad/1d/4fad1d8c-b22e-f94d-d540-6dcc101c365a/01_kampf_wald.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/66/f9/8466f9f9-4666-c761-2fc0-50b69b57c6da/05_start.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fc/46/76/fc46762c-bc56-0bdd-4655-c6c455f4cc1f/06_shop.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/f4/0a/5df40a34-0234-afdd-38a6-bd259d2d8e22/08_eis.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/48/b7/4748b730-e1eb-5121-51a2-2a1b91018362/02_weltall.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/28/df/4428dfd0-a7c5-6525-6037-53bf9ef02ae7/03_tiefsee.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/e1/e9/23e1e98b-4b31-9057-fca3-f04a12cbeaa2/04_boss.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/e9/b4/10e9b4f4-2ec5-3ae0-5e2e-f375f7799321/07_pirat.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/15/7a/be157a4d-5fda-b64f-abff-d61954592f39/01_kampf_wald.png/320x480bb.jpg"
+  ],
+  "trackId": 6821381619,
+  "trackName": "MathWarrior: Mathe Klasse 1-4",
+  "version": "1.0"
+ },
+ "6821731497": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/20/ef/a620ef15-622d-c16c-1cb1-e6d3eefccc68/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-11T16:19:47Z",
+  "description": "PitchPro ersetzt Zettel und Stift am Spielfeldrand. Tore, Karten und Wechsel notierst du mit einem Tipp – die App führt Spielstand, Spielminute und die Spielzeit jedes Spielers mit. Nach dem Abpfiff steht der Spielbericht fertig zum Teilen bereit.\n\nGemacht für Trainerinnen und Trainer im Jugend- und Amateurfußball – vom 5er bis zum 11er, jede Spieldauer frei einstellbar.\n\nLIVE PROTOKOLLIEREN\n• Tore, Elfmeter, Eigentore, Vorlagen, Gelb, Gelb-Rot und Rot mit einem Tipp\n• Schnelltasten für Tore – auch für den Gegner, mit oder ohne Gegnerkader\n• Spieluhr mit Halbzeit, Vierteln oder freien Abschnitten, Nachspielzeit, Verlängerung und Elfmeterschießen\n• Vertippt? Jedes Ereignis lässt sich nachträglich ändern oder löschen\n• Notizen mit Spielminute während des Spiels\n• Bildschirm bleibt an, solange die Uhr läuft; heller Modus für pralle Sonne\n\nFAIRE SPIELZEIT\n• Wechselerinnerung alle X Minuten – mit Vibration, Ton und Benachrichtigung\n• Wechselvorschläge nach bisheriger Spielzeit, der Torwart bleibt drin\n• Wechselplan vorab erstellen: PitchPro schlägt eine faire Rotation vor\n• Block-Wechsel: mehrere Spieler auf einmal tauschen\n\nBERICHT & STATISTIK\n• Spielbericht als Text oder als Ergebnis-Grafik für WhatsApp & Co.\n• Saisonstatistik: Tore, Vorlagen, Einsätze, Minuten und Anteil an der Spielzeit\n• Spielerprofil mit allen Spielen und Direktvergleich gegen jeden Gegner\n• Export als Tabelle (CSV)\n• Vergessene Spiele nachtragen\n\nZUSAMMEN STATT ALLEIN\n• Spielbericht per QR-Code, Nachricht oder Datei an ein anderes PitchPro schicken\n• Spieltag an einen Helfer senden: ein Elternteil protokolliert, du führst den Bericht danach mit deinem Spiel zusammen\n• Beim Teilen wählbar: nur Vornamen, nur Rückennummern oder volle Namen\n• Kader per Liste einfügen (z. B. aus WhatsApp oder DFBnet), als CSV-Tabelle oder aus der Taktik-App TacticBoard importieren\n\nDEINE DATEN BLEIBEN BEI DIR\nKein Konto, keine Werbung, kein Server. Alle Daten liegen nur auf deinem Gerät. Sicherung als Datei, z. B. für ein neues Gerät.\n\nGRATIS UND VOLLVERSION\nPitchPro ist kostenlos mit einem eigenen Team und drei Spielen. Die Vollversion gibt es als einmaligen In-App-Kauf – kein Abo: beliebig viele Teams und Spiele, Statistik über die ganze Saison. Wer PitchPro früher gekauft hat, behält die Vollversion automatisch.\n\nAuf Deutsch und Englisch.",
+  "fileSizeBytes": "2905088",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Sport",
+   "Dienst­programme"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/f6/34/4ef634a6-2e03-3641-3db2-c115d6e874e5/iPad_13_DE_01_live.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/61/02/e661024a-f60f-3b9f-c89c-fab53a49545b/iPad_13_DE_02_sheet.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/17/ee/4417ee6b-86ff-2fc3-c87f-deed97cd8792/iPad_13_DE_03_due.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/18/d8/68/18d8681e-c7c3-d2ee-0447-0de6b9e5036d/iPad_13_DE_04_field.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a7/5b/0f/a75b0f4e-75cf-b0cc-d036-ca02ee986b25/iPad_13_DE_05_report.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ac/66/bb/ac66bb78-7c4a-a706-1bc6-4f85e33cd3c1/iPad_13_DE_06_stats.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/65/0b/99650b41-57c5-574d-645c-8f6888760a93/iPad_13_DE_07_home.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "16.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/72/94/07/72940715-2f8d-1733-d7a2-51cc9e462051/iPhone_mittel_DE_01_live.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/56/f6/2056f6cd-b254-c362-2a9e-3a231b8a7181/iPhone_mittel_DE_02_sheet.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/aa/a1/5faaa11c-c823-5f1d-ebd5-e452de51d68a/iPhone_mittel_DE_03_due.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/76/92/89769229-6fae-2ee9-38dd-ea3205579b3f/iPhone_mittel_DE_04_field.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/ee/ca/34eecab6-a624-5ed6-13eb-9e0ce4d86bdd/iPhone_mittel_DE_05_report.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/44/75/c5447539-b92a-26a1-ffa2-98df1547bf8f/iPhone_mittel_DE_06_stats.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/6e/37/f96e37da-63a7-cd03-dcfb-907f9e82c6a4/iPhone_mittel_DE_07_home.png/320x480bb.jpg"
+  ],
+  "trackId": 6821731497,
+  "trackName": "PitchPro – Spielnotizen",
+  "version": "1.2.0"
+ },
+ "6822054559": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/11/8a/ba118a20-00a4-280a-7179-71332f1314f0/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-10T06:28:40Z",
+  "description": "Blattwerk bearbeitet PDFs direkt auf deinem Gerät – Formulare, Briefe und Unterlagen im Alltag ebenso wie Arbeitsblätter im Unterricht. Ohne Konto, ohne Cloud, ohne Werbung.\n\nKOSTENLOS – MIT VOLLVERSION FÜR DIE EXTRAS\n• Kostenlos: PDFs bearbeiten, ausfüllbar machen und teilen\n• Vollversion als einmaliger In-App-Kauf, kein Abo: Hilfen und Lösungsblatt, Aufgabengenerator, Mathe-Werkzeuge, Texterkennung und Auswertung ausgefüllter Schüler-PDFs (unten mit „Vollversion“ gekennzeichnet)\n\nPDFS BEARBEITEN – FÜR ALLE\n• Vorhandenen Text im PDF einfach antippen und ändern\n• Textstellen farbig markieren\n• Absätze und Bilder entfernen – sie werden wirklich aus dem PDF gelöscht\n• Eigenen Text, Bilder und Fotos einfügen\n• Formulare ausfüllbar machen: Linien, Lücken und Kästchen werden zu Feldern\n• Seiten ordnen, drehen, ergänzen und das ganze Dokument durchsuchen\n• Scans und Fotos gerade ziehen, zuschneiden und aufhellen\n\nZWEI WERKSTÄTTEN\n• PDF-Werkstatt: vorhandene PDFs, Scans und Fotos öffnen, bearbeiten, Seiten ordnen, durchsuchen und ausfüllbar machen\n• Unterrichtswerkstatt: Arbeitsblätter, Klassenarbeiten, Listen und Fach-Vorlagen für jedes Fach erstellen\n• Auf Deutsch und Englisch\n\nDATENSCHUTZ VON ANFANG AN\n• Alles bleibt auf deinem Gerät – Dokumente, Fotos und auch ausgefüllte Schüler-PDFs bei der Auswertung\n• Keine Anmeldung, keine Werbung, kein Tracking\n• Arbeitet offline, auch die Texterkennung\n\nARBEITSBLÄTTER ANPASSEN\n• Lösungen im Verlagsmaterial für die Schülerfassung ausblenden\n• Eigene Aufgaben und Hinweise einfügen, alte Aufgaben abdecken\n• Texterkennung für Scans und Fotos: Text ändern, durchsuchbar und vorlesbar machen (Vollversion)\n• Ausschnitte aus Schulbuch-PDFs mit Quellenangabe\n\nFÜR SCHÜLERINNEN UND SCHÜLER AUSFÜLLBAR\n• Lücken, Linien und Kästchen werden auf Knopfdruck zu ausfüllbaren Feldern\n• Textfelder, Einfachauswahl, Auswahllisten und Ziffernkästchen\n• Ankreuzkästchen für Multiple-Choice-Aufgaben\n• Das PDF funktioniert in der Dateien-App, in Adobe Reader, GoodNotes und im Browser\n\nFÜR JEDES FACH\n• Fach-Vorlagen: Versuchsprotokoll, Vokabelliste, Textarbeit, Quellenanalyse, Werkbetrachtung und Selbsteinschätzung\n• Aufgabengenerator: Rechenaufgaben bis 1000, Lückentexte mit Feld direkt in der Lücke, Vokabeln und Frage-Antwort-Listen – mit hinterlegten Lösungen (Vollversion)\n• Materialsammlung mit Fach, Thema, Jahrgang, Schlagwörtern und Favoriten\n\nNICHT NUR ARBEITSBLÄTTER\n• Neues Blatt als Arbeitsblatt, Klassenarbeit, Liste, Brief oder Info – Kopfzeile mit Titel und Name, Klasse, Datum einzeln wählbar\n• Listen zum Abhaken, etwa wer das Geld für die Tagesfahrt abgegeben hat: Spalten zum Abhaken, zum Ausfüllen und mit fortlaufender Nummer\n• Klassenliste einfügen, abhaken in Blattwerk oder im PDF\n• Eigene Vorlagen sichern und mit einem Tipp wiederverwenden\n\nVORLAGEN MIT PASSENDEM HINTERGRUND\n• Neue Blätter mit Kästchen, Linien, Punktraster, Millimeterpapier oder Koordinatensystem\n• Kopfzeile mit Name, Klasse und Datum als ausfüllbare Felder\n• Schreiblinien für ausgedruckte Blätter\n\nMATHEMATIK\n• Formeln mit Brüchen, Wurzeln, Potenzen und Indizes (Vollversion)\n• Koordinatensysteme mit Funktionsgraphen, Kreise, Dreiecke, Vierecke und Winkel (Vollversion)\n• Wertetabellen mit ausfüllbaren Zellen\n• Strecken, Pfeile, Rechtecke und Rechenkästchen\n\nEIN BLATT – DREI FASSUNGEN\n• Hilfen und Lösungen auf eigenen Ebenen (Vollversion)\n• Neben der Schülerfassung auch eine Fassung mit Hilfen und das Lösungsblatt (Vollversion)\n• QR-Code zur Selbstkontrolle, funktioniert ohne Internet (Vollversion)\n\nAUSWERTEN UND BEWERTEN\n• Ausgefüllte Schüler-PDFs einlesen: Übersicht je Aufgabe und je Schüler (Vollversion)\n• Korrigierte PDFs mit Häkchen, Lösungen und Kommentar zurückgeben (Vollversion)\n• Klassenarbeiten mit Punkten, Anforderungsbereichen und Notenschlüssel\n• Erwartungshorizont auf Knopfdruck (Vollversion)\n• Lesefreundliche Kopie mit größerer Schrift",
+  "fileSizeBytes": "22731776",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Produktivität"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/04/48/39044833-baa8-b4bd-4d80-146dc05b1b6a/1.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ae/78/97/ae789725-c57e-f4ea-310e-1e1078dbb3e3/2.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/22/32/a6223285-46f6-2f65-28f8-6599165f6a66/3.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/06/47/99064704-3a35-b887-7883-8dd6072ea189/4.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1e/c1/c3/1ec1c372-fb69-33aa-f6f0-5c6827b53ec7/5.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/60/d4/6a60d4dd-0092-30f9-98de-e2ca5beddb3c/6.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/eb/b6/92ebb6da-5dcc-4741-cf2d-3088bb6feca7/7.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/7f/09/3c7f0986-9c85-76d8-9952-7d9a494d6488/8.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/63/fe/6e63fe5c-1d72-a2b4-cd59-b89275e258f2/9.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/25/32/2025329c-9e0e-3fa3-d953-063cbe52b617/10.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/11/99/eb/1199eb61-1eec-ab05-c8c3-9d16959fb4dc/1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/a3/7a/a3a37a2c-e7fd-1a64-cba6-eb08c0c1da1d/2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/6e/dc/746edc30-9c2a-117c-2f15-45cae8bdeade/3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/0d/9e/c50d9ed9-34e9-841b-a60a-3605aebe9fa8/4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/73/c8/b4/73c8b4da-d01c-4e2d-3b19-213855c05680/5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/9b/b1/399bb1eb-ba38-41c4-cc2f-d51160af7d0f/6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/89/d6/ed89d63d-9609-431a-bd18-c0a437e3d57a/7.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cf/8d/c1/cf8dc1ab-2c9d-fe1e-8ede-dbb83a0b5ec4/8.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/2e/7c/c82e7c79-8b1b-3d62-f8ed-8f734bf5da47/9.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/94/b7/5294b736-51b3-a665-d0ea-ec5f3edb4755/10.png/320x480bb.jpg"
+  ],
+  "trackId": 6822054559,
+  "trackName": "Blattwerk – PDF bearbeiten",
+  "version": "1.5.6"
+ },
+ "6826549445": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/eb/84/e1/eb84e175-8b06-427d-ac43-835436a67294/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-16T17:55:04Z",
+  "description": "Zirkelwerk bringt das Geometrieheft auf iPad und iPhone: Karopapier, Zirkel, Geodreieck, Lineal, Parabelschablone und Winkelfunktionen-Schablone – so maßstabsgetreu, dass bei 100 % Zoom 1 cm auf dem Bildschirm 1 cm in echt ist. Entwickelt von einem Mathematiklehrer und Fachseminarleiter für den Mathematikunterricht der Sekundarstufe I.\n \nIDEAL FÜR DIE DIGITALE TAFEL\nKonstruktionen am Beamer, Smartboard oder Display vorführen – auch ohne klassische Tafel. Im Präsentationsmodus entsteht die Konstruktion Schritt für Schritt, jeder Schritt groß beschriftet: ideal für Erarbeitungs- und Sicherungsphasen.\n \nKONSTRUIEREN WIE IM HEFT\n• Zirkel: Spitze einstechen, Radius aufziehen oder abgreifen, Bogen drehen – den Radius auf Wunsch auch eintippen\n• Geodreieck mit Millimeter- und Gradskala, Lineal mit 20 cm\n• Parabelschablone: die Normalparabel y = x² mit 1 cm Einheit anlegen, drehen und sauber entlangzeichnen\n• NEU: Winkelfunktionen-Schablone – Sinuskurve über eine volle Periode und Tangenskurve als Schlitze zum Entlangzeichnen, 1 cm als Einheit, oben eine Winkelskala in Bogenmaß und Grad\n• Auswählen wie in Notability: umranden, verschieben, duplizieren\n• Punkte rasten in Schnittpunkte und Endpunkte ein, Längen auf ganze Millimeter, Winkel auf ganze Grad\n• Apple Pencil zeichnet, Finger verschieben und zoomen, der Handballen stört nicht\n• Beschriften, Texte, Farben, Textmarker, Radierer und Rückgängig\n• Bilder einfügen, zum Beispiel eine Aufgabe aus dem Schulbuch\n \nKONSTRUKTIONSBESCHREIBUNG UND WIEDERGABE\n• Zirkelwerk erkennt aus der Zeichnung, was konstruiert wurde, und schreibt die Schritte in Befehlsform mit\n• Wiedergabe: Die Konstruktion entsteht Schritt für Schritt neu – Zirkel, Geodreieck und Schablonen bewegen sich dabei sichtbar\n• Schritte vorlesen lassen und als Lückentext ausdrucken – hilfreich für die Sprachförderung\n \nPRÄSENTIEREN\n• Ruhige Oberfläche ohne Leisten, kräftige Linien, Schritt für Schritt per Tippen, Pfeiltaste oder Presenter\n• Zeigestift: zeigen, ohne Spuren zu hinterlassen\n• Läuft mit normaler Bildschirmspiegelung (AirPlay, HDMI)\n \nLABOR\n• Übungen zum Kennenlernen von Geodreieck, Zirkel und Parabelschablone – mit Prüfung, Hilfen und Lösung\n• Kongruenzsätze SSS, SWS, WSW und SsW mit eigenen oder zufälligen Werten, Planfigur und Prüfung der Zeichnung\n• Grundkonstruktionen fertig vorführen: Mittelsenkrechte, Winkelhalbierende, Lot, Senkrechte, Parallele, Umkreis, Inkreis und Thaleskreis\n• Gestufte Hilfen: Denkanstoß, nächster Schritt, Geisterbild, Lösung\n• Körper und Netze vom Würfel bis zur Kugel – drehen, falten, Oberfläche und Volumen, alle 11 Würfelnetze mit Quiz\n \nFÜR DEN UNTERRICHT\n• Aufgaben als QR-Code zeigen: Die Klasse scannt mit der Kamera und arbeitet sofort auf dem eigenen Blatt\n• Ergebnisse kommen als QR-Code zurück, die Lehrkraft sieht die Auswertung der ganzen Klasse\n• PDF-Export in Originalgröße, auf Wunsch mit Karo und Konstruktionsbeschreibung\n• Auswahl als Bild teilen, etwa für Notability, und Vorlage Koordinatensystem mit frei wählbarer Einteilung\n• Netze mit Klebelaschen zum Ausdrucken und Basteln\n• Video der Wiedergabe für Erklärvideos und Lernplattformen\n• Ordner und Sicherung aller Blätter\n \nKOSTENLOS UND VOLLVERSION\nKostenlos: alle Zeichengeräte einschließlich der Schablonen, Auswählen, Bilder, Texte und Farben, die Wiedergabe mit Kurzbeschreibung, die Übungen im Labor, drei gespeicherte Blätter mit bis zu fünf neuen Konstruktionen pro Tag sowie das Öffnen und Prüfen von QR-Aufgaben. Den Präsentationsmodus kannst du zweimal kostenlos ausprobieren.\nDie Vollversion ist ein einmaliger In-App-Kauf ohne Abo und über die Familienfreigabe teilbar. Sie schaltet unbegrenzt viele Blätter ohne Tagesgrenze, die ausformulierte Beschreibung, das übrige Labor, den PDF-, Bild- und Video-Export, das Koordinatensystem, QR-Aufgaben und Abgaben sowie den Präsentationsmodus frei.\n \nDATENSCHUTZ\nKeine Werbung, kein Konto, kein Tracking. Alle Blätter bleiben auf deinem Gerät.",
+  "fileSizeBytes": "2460672",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/72/4a/5f724a48-aebb-11d5-c8b8-a48241bee34d/01-construct.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/16/e3/4a/16e34aa4-cc36-8e1b-8e72-2c0bb9c0a800/02-parab.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/1f/b6/4b1fb6bb-8edb-4453-9f97-e7653fc9b064/03-exercises.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/7e/9e/3f7e9ee7-d44a-bafa-5dfd-b25a5062b5cb/04-present.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/54/25/27542503-b604-54ee-2138-01c6d647eb3d/05-playback.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/ef/88/87ef88b9-7a87-1e92-1b19-5c72d46358f3/06-hints.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e6/0a/e5/e60ae525-6393-4efe-a228-3cb6c91c24f7/07-solids.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f6/98/44/f698445d-c66a-36c0-dee5-a60f4a0516c7/08-qr.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/dd/e0/d9dde0e4-85eb-904f-47cb-d6a0604db6a4/09-results.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c7/89/20/c78920b1-b7cc-bb0e-b5bd-e433f4167224/10-extras.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN",
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/00/2a/83002a7a-d8e4-b233-027d-385d42174412/01-construct.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/1e/de/941ede62-a0b0-5808-4a31-4e43380aa8df/02-parab.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/04/e6/fc/04e6fc0e-4b76-6184-bfad-1784be8c84bd/03-exercises.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/33/8d/bd/338dbd41-0787-c200-e23d-cd28ceebd9cd/04-present.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/6f/0a/316f0ae6-5c4d-18ae-5e89-1d3440317aff/05-playback.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/be/b3/a3beb3fc-729c-09a6-18d9-c5449731b433/06-hints.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0f/13/37/0f13378b-aaf8-c5a3-abc2-112c03b38f2a/07-solids.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f3/ae/60/f3ae6028-61e9-5bd3-1d3c-ba8da31575af/08-qr.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/d0/82/a1d08272-bcc5-6596-5703-a8e5a167cf76/09-results.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/b7/41/ecb74170-621e-5695-52be-346a815e7da3/10-extras.png/320x480bb.jpg"
+  ],
+  "trackId": 6826549445,
+  "trackName": "Zirkelwerk Geometrie",
+  "version": "1.0.10"
+ },
+ "6826882996": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/4e/a5/0c4ea518-f6f1-d681-e3cc-8a6167114753/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-20T22:22:51Z",
+  "description": "GradeGoal behält deine Noten im Blick – von der ersten Klassenarbeit bis zum Abi: Zeugnisnoten eintragen, Durchschnitt berechnen, Wunschnoten setzen und sehen, was du noch brauchst, um sie zu erreichen.\n\nDEIN ZEUGNIS AUF EINEN BLICK\nAlle Fächer mit Zeugnisnote und Gesamtschnitt. Setz dir Wunschnoten – erreichst du eine, gibt es Konfetti. Ein Beispielzeugnis zeigt dir alle Funktionen, bevor du selbst etwas einträgst.\n\nEINZELNOTEN MIT GEWICHTUNG\nKlassenarbeiten, Mündliches, Tests, Referate: Trag Einzelnoten in Kategorien ein und gewichte sie wie an deiner Schule. Daraus ergibt sich ein Notenvorschlag. Fächer und Kategorien lassen sich umbenennen und sortieren.\n\nWAS BRAUCHE ICH NOCH?\nDer Zielrechner zeigt, welche Note du in der nächsten Arbeit brauchst, um deine Wunschnote zu schaffen. Mit dem Was-wäre-wenn-Regler siehst du sofort, wie eine weitere Note deinen Schnitt verändert.\n\nNOTENVERLAUF\nEin Diagramm je Fach zeigt die Entwicklung deiner Noten, der Langzeitverlauf alle Halbjahre im Vergleich.\n\nABITUR-RECHNER\nBlock I und Block II nach der bundesweit einheitlichen Formel: Gesamtpunkte, Abiturnote und die wichtigsten Bedingungen. Welche Halbjahre eingebracht werden, legt dein Bundesland fest – die App rechnet mit dem, was du einträgst.\n\nNOTENSCHLÜSSEL\n34 von 50 Punkten – welche Note ist das? Linear oder mit eigenem Schlüssel je Fach, inklusive Notenspiegel. Punkte lassen sich direkt als Note eintragen.\n\nFÜR JEDE SCHULFORM\nNoten 1–6 (auch mit Tendenzen), Punkte 0–15, Prozent oder jede eigene Zahlenskala – zum Beispiel 1–5 wie in Österreich oder 6 als beste Note wie in der Schweiz. Fachgewichtung, ausgewählte Durchschnitte für Abschlüsse, Profile für Geschwister. Ein neues Halbjahr übernimmt deine Fächer und Einstellungen – ohne Noten.\n\nSICHER UND PRIVAT\nKeine Werbung, kein Konto, kein Tracking. Alle Daten bleiben auf deinem Gerät, die App funktioniert offline. Optional schützt eine PIN vor neugierigen Blicken. Sicherung, CSV-Export und Zeugnis zum Drucken sind eingebaut – und die App erinnert dich, wenn eine Sicherung fällig ist.\n\nGRATIS STARTEN\nEin Schuljahr mit bis zu zwei Halbjahren ist gratis – mit allen Funktionen. Für beliebig viele Schuljahre schaltest du die App einmalig frei. Kein Abo.\n\nEntwickelt von Simon Mählmann, Wisdompeak Apps.",
+  "fileSizeBytes": "3559424",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Produktivität"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/43/1a/c1431a99-3e27-8c37-84c6-d0d3cf49936e/1-zeugnis.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/74/39/c7/7439c7d5-c0d6-3d5f-55a7-98eefde8c6f2/2-fach.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/70/bd/0870bd3b-54e9-8107-4a5a-9d0dd546194a/3-was-waere-wenn.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/3d/f7/b73df7d6-4494-3265-61f0-c3890c72b71e/4-abitur.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/ef/21/49ef21ea-0ad0-0776-9583-aab058159a9a/5-notenschluessel.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/14/20/81142047-1ed3-2c33-9edf-950424e29eb1/6-dunkel.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/4a/70/ed4a70fb-52aa-5dbf-d266-ce4615bc5dd1/1-zeugnis.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9e/72/cf/9e72cf1a-a4f8-f54a-45c0-193f18ebfc90/2-fach.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/08/0f/91080f43-f331-10a5-68a3-51bde9ff013c/3-was-waere-wenn.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/28/5c/a9285cdf-14c4-f101-26b6-494d32f5427c/4-abitur.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/09/af/27/09af27ad-4edc-60c4-d047-ee7cb1fe86a7/5-notenschluessel.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/48/b1/6248b151-aca8-fb8c-49c8-9d15d50a3471/6-dunkel.png/320x480bb.jpg"
+  ],
+  "trackId": 6826882996,
+  "trackName": "GradeGoal: Noten bis zum Abi",
+  "version": "1.9.0"
+ },
+ "6827189423": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/de/f3/d1def3e7-5d84-b590-0c92-4d4fc18b69cf/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-18T20:18:39Z",
+  "description": "Am Regler ziehen und zusehen, wie sich die Kurve verändert: MathFunctions Explorer macht sichtbar, was die Parameter einer Funktionsgleichung mit ihrem Graphen machen. Für den Mathematikunterricht von Klasse 7 bis 13, für Hausaufgaben und für die Vorbereitung auf Klassenarbeiten und Abitur.\n\nLERNPFADE – SELBSTSTÄNDIG LERNEN\nVier Lernpfade führen Schritt für Schritt durch lineare, quadratische, Exponential- und trigonometrische Funktionen – in der Reihenfolge, die man aus dem Schulbuch kennt. Jeder Schritt hat vier Phasen:\n• Vermuten: erst eine Vermutung, dann ausprobieren\n• Entdecken: Aufträge direkt am Graphen lösen\n• Merken: das Wichtigste im Merkkasten\n• Üben: kurzer Test mit Rückmeldung\nTypische Denkfehler werden erkannt und erklärt. Wer schon sicher ist, testet sich direkt ein.\n\nFREIER EXPLORER\n• Neun Funktionsklassen: linear, quadratisch (drei Darstellungsformen), ganzrational, exponentiell, Logarithmus, Sinus und Tangens, Wurzel, Betrag, gebrochenrational\n• Regler und Zahlenfeld für jeden Parameter – auch Brüche wie 3/4 oder π/2\n• Nullstellen, Scheitelpunkt, Achsenabschnitt, Asymptote und Wendepunkt\n• Ableitung, Tangente und Sekante mit Steigungsdreieck\n• Zweite Kurve g(x) mit berechneten Schnittpunkten\n• Wertetabelle mit Differenzen und Quotienten, neben dem Graphen auf dem iPad\n• x-Achse in π-Schritten, Spur, Vergleichskurve, Vollbild und Beamer-Modus\n• Eigene Buchstaben für die Parameter – so wie im eigenen Schulbuch\n\nÜBEN UND PRÜFEN\n• Zuordnen, Nachbauen, Wettkampf und Fehlersuche\n• Adaptives Training und Prüfungstraining mit Zeitbegrenzung\n• Kompetenzübersicht je Funktionsklasse\n\nFÜR LEHRKRÄFTE\n• Eigene Quizze aus sechs Aufgabentypen, weiterzugeben per Code oder QR-Code\n• Arbeitsblätter und separate Lösungsblätter als PDF\n• Ergebniscode aus dem Lernpfad: Schülerinnen und Schüler zeigen ihren Stand – ohne Konto, ohne Server\n\nDATENSCHUTZ\nDie App läuft vollständig auf dem Gerät. Keine Anmeldung, keine Werbung, kein Tracking, keine Server. Nach der Installation funktioniert alles offline – auch im Klassenraum ohne WLAN.\n\nKOSTENLOS UND PRO\nKostenlos sind lineare und exponentielle Funktionen mit den fertigen Quizzen, Wettkampf und Fehlersuche sowie der erste Schritt jedes Lernpfads. Ein einmaliger In-App-Kauf (kein Abo) schaltet alles andere frei: alle Funktionsklassen und Lernpfade, Ableitung und Sekante, zweite Kurve, eigene Quizze, Arbeitsblätter, Bildexport und mehr. Mit „Käufe wiederherstellen“ nutzt du Pro auf allen Geräten mit derselben Apple-ID.\n\nFür Schulen gibt es zusätzlich „MathFunctions Explorer Schule“: alle Funktionen zum festen Preis, ohne In-App-Kauf, ideal für Apple School Manager.\n\nFragen, Fehler und Wünsche aus dem Unterricht: smaehlmann.appdev@gmail.com",
+  "fileSizeBytes": "2122752",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/6a/32/ed6a32a0-90e1-042f-27fc-91837071561f/01-home.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/53/cb/b853cb46-052b-0c33-87dd-ee729262c762/02-lesson.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/7b/c9/367bc903-85cd-be1b-0259-abc1ce053f88/03-calculus.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/77/6f/ed/776fed40-d352-6e22-ae02-7d697e43def7/04-table.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/a5/f6/8da5f656-3dd8-433e-1157-fd8733cd9d0a/05-trap.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/68/83/5f/68835f85-154d-c0f8-2a26-0d0359d7b321/06-code.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/d8/0c/e4d80c3a-c73b-47c4-1bbf-30487ab3592f/07-trigDark.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/5d/6a/fe5d6acf-39bd-8e7d-5ae1-9e5ec9e17eb4/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/72/2e/9c722e24-5679-d093-402d-e48b89fe4f70/02-lesson.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/8c/c5/e88cc548-4f0d-6b5d-ad12-773a746094e9/03-calculus.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/b5/53/f4b5536a-9dfd-d0a4-a95e-9a16edce3c88/04-table.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/b7/0f/beb70f41-dffe-447e-940b-a21eda04f487/05-trap.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/dc/57/c0dc5769-c319-d62d-2e8a-e0ec55d0bd50/06-code.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/1c/2f/c11c2f64-f07c-d957-5656-b1b645da48c6/07-trigDark.png/320x480bb.jpg"
+  ],
+  "trackId": 6827189423,
+  "trackName": "MathFunctions Explorer",
+  "version": "1.0"
+ },
+ "6827208548": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d7/61/1e/d7611e8e-e7e0-4a60-2e9d-dea241c924fb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-29T16:20:49Z",
+  "description": "Der private Planer für Schule und Alltag: Stundenplan, Hausaufgaben und Klassenarbeiten zusammen mit Aufgaben, Terminen, Einkauf und Gewohnheiten – für Schüler, Studierende, Lehrkräfte und alle, die ihre Woche im Griff haben wollen. Der ToDo Organizer braucht kein Konto und keinen Server: Alle Daten bleiben auf deinem Gerät.\n\nFÜR SCHULE UND UNTERRICHT\n• Stundenplan mit eigenen Zeiten, Fächern, Klassen und Räumen\n• Ferien und Feiertage für Deutschland, Österreich und die Schweiz – Stunden fallen dort automatisch weg\n• A/B-Wochen, auf Wunsch ohne Ferienwochen gezählt\n• Ausfall und Vertretung für einzelne Tage\n• Mehr- und Minderstunden: Vertretungen, Ausfälle und Aufsichten mit Saldo, auch als PDF\n• Notizen zu jeder Stunde, als Stundenverlauf je Kurs\n• „Für die nächste Stunde merken“: der Hinweis erscheint an der nächsten Stunde der Klasse\n• Wie viele Stunden bleiben bis zur Klassenarbeit und bis zu den Ferien – je Kurs\n• Hausaufgaben „bis nächste Mathe“: fällig zur nächsten Stunde, über Ferien hinweg\n• Klassenarbeiten planen: vorbereiten, schreiben, korrigieren mit Rückgabefrist\n• Klausuren: ein Lernplan mit verteilten Einheiten bis zum Termin\n\nSCHREIB EINFACH, WAS ZU TUN IST\n„Zahnarzt morgen 15 Uhr #Privat !“, „Training Di 18–19:30“ oder „Müll rausbringen jeden Dienstag“ – die Schnelleingabe erkennt Datum, Uhrzeit von–bis, Kategorie, Priorität und Wiederholung von selbst.\n\nDEINE WOCHE AUF EINEN BLICK\nDie Startseite zeigt die ganze Woche: Aufgaben, Termine aus deinen Kalendern und deinen Wochenplan, nach Uhrzeit sortiert. Überfälliges steht gesammelt obenauf und lässt sich mit einem Tippen auf heute oder morgen legen. Sonntags gibt es einen kurzen Wochenrückblick.\n\nAUFGABEN, WIE DU SIE BRAUCHST\n• Eigene Kategorien mit freier Farbwahl, Prioritäten und Notizen\n• Fälligkeitsdatum mit Uhrzeit von–bis, etwa fürs Training\n• Erinnerung zur Fälligkeit oder vorab: 15 Minuten, eine Stunde, ein, zwei Tage oder eine Woche\n• Wiederholungen: täglich, werktags, wöchentlich, monatlich, jährlich oder frei („alle 3 Tage“), auf Wunsch ab Erledigung\n• Unterpunkte mit Fortschrittsbalken für größere Vorhaben\n• Fotos zu Aufgaben\n• Vorlagen für Wiederkehrendes wie Urlaub packen oder Wohnung putzen\n• Abhaken, Verschieben und Löschen lassen sich rückgängig machen\n• Ohne Schule wird der Stundenplan zum Wochenplan, etwa fürs Training\n\nKALENDER\nAlle Aufgaben im Monatsraster, mit den Terminen deiner Kalender auf dem Gerät – auch Google – und bis zu acht Kalender-Abos (Schule, Verein) in eigener Farbe.\n\nGEWOHNHEITEN\nJoggen, Lesen, Wasser trinken: Wochenziel festlegen, Tage abhaken und die Serie wachsen sehen.\n\nEINKAUFSLISTEN\nMehrere Listen, etwa für Supermarkt und Drogerie. Die App schlägt vor, was du oft kaufst. Im Laden abhaken, Erledigtes aufräumen, Liste teilen.\n\nERINNERUNGEN\nEine tägliche Übersicht zur gewünschten Uhrzeit und Erinnerungen zu jeder Aufgabe – auch bei geschlossener App. Direkt aus der Mitteilung verschieben oder abhaken.\n\nWIDGET UND SCHNELLZUGRIFF\nDein Tag auf dem Home-Bildschirm. Lange aufs App-Symbol drücken: neue Aufgabe oder Vertretung.\n\nSICHERUNG\nJede Woche automatisch in die Dateien-App, dazu Sicherung von Hand, auf Wunsch verschlüsselt (AES-GCM).\n\nPRIVAT VON ANFANG AN\n• Kein Konto, keine Registrierung\n• Kein Server: Deine Einträge verlassen das Gerät nur, wenn du selbst sie exportierst oder teilst\n• Keine Werbung, kein Tracking, keine Analyse\n\nTESTEN UND VOLLVERSION\nDie App ist kostenlos, 30 Tage lang mit allen Funktionen. Danach bleiben Aufgaben mit Schnelleingabe, Uhrzeit, Erinnerungen, Wiederholungen, Unterpunkten und Notizen, Feiertage, Ferien und Sicherung frei. Kalender, Fotos, Vorlagen, Wochen- und Stundenplan mit allen Schul-Funktionen, Gewohnheiten, Einkaufslisten und Statistik gehören zur Vollversion: ein einmaliger Kauf, kein Abo, mit Familienfreigabe. Die Testphase endet von selbst, nichts wird berechnet. Deine Einträge bleiben immer gespeichert.\n\nFür iPhone und iPad.",
+  "fileSizeBytes": "3887104",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Produktivität",
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/e3/cf/14e3cfd1-81e6-ed65-9bbf-785e8e7cd5ad/01-woche.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/ae/1f/d1ae1fd1-527b-2864-2586-c964cbd92fb5/02-stundenplan.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/11/f9/3611f9bd-25df-5704-d709-8772ffee1db7/03-notizen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/a7/0f/a0a70f4b-79b5-a18f-8066-3ae62410c066/04-stunden.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/1e/49/f91e49b7-cc1c-20cd-e2fc-0ee672936cd4/05-klassenarbeit.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b7/3f/df/b73fdf6f-76c5-9956-10ab-5c42c96725de/06-schnelleingabe.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/cc/b5/80ccb5f4-c930-27ee-c038-510971c25062/07-aufgabe.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/ab/34/d8ab34a5-e9c7-e402-99eb-43412d1b9d91/08-gewohnheiten.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/24/1c/06241c3c-ee9b-d10c-f1b7-1737fbfcdbfb/09-einkauf.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/dd/96/c5dd96ee-81b4-6d19-620e-882a48b92b63/10-privat.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN",
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/6e/b5/996eb5fe-3408-293b-3f0c-b6f5a92a28c1/01-woche.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/4a/49/7a4a49fc-4224-d388-879c-213d0d7cc31f/02-stundenplan.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9b/e0/af/9be0afba-2213-d3f6-d1c5-8e9c9e6339da/03-notizen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/43/4b/6f434b2a-b259-1308-f73b-b35902eac63a/04-stunden.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/74/54/647454bd-9f97-614b-b940-63e4b97c8d52/05-klassenarbeit.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3a/01/ce/3a01ceae-c68d-db06-f248-493c316a95d5/06-schnelleingabe.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/86/7d/3b867d60-005d-3581-a46b-6269644c4471/07-aufgabe.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/ec/8b/26ec8b57-f86e-d8a8-9464-b7af5cc4ce48/08-gewohnheiten.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a4/30/55/a4305514-62b1-06b7-0e87-76fbe08f5fcf/09-einkauf.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/63/27/b5632722-a3f2-66a7-b88e-e93e3bc95be2/10-privat.png/320x480bb.jpg"
+  ],
+  "trackId": 6827208548,
+  "trackName": "ToDo Organizer",
+  "version": "1.0"
+ },
+ "6827714338": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/55/c0/d955c049-7e11-c352-272e-086218464539/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-14T23:36:40Z",
+  "description": "Turnierkompass ist der Turnierplaner für Verein, Schule und Sportunterricht – vom ersten Team bis zur Siegerehrung. Ob Hallenturnier, Fußballturnier im Sommer, Jugendturnier, Schulturnier oder Sportfest: Du trägst die Teams ein, wählst den Modus, und Turnierkompass erstellt den kompletten Turnierplan mit Spielplan, Feldern, Uhrzeiten und Schiedsrichtern. Für Fußball gemacht, für jede Sportart einstellbar: Tore, Punkte oder Sätze – auch für Handball, Volleyball, Basketball, Hockey, Floorball, Tischtennis oder Badminton.\n\nSPIELPLAN IN MINUTEN\n• Jeder gegen jeden, Gruppenphase mit K.-o.-Runde (auch beste Dritte und Platzierungsspiele) oder reines K.-o.-System\n• Auslosung nach Stärke, zufällig oder von Hand – per Antippen umsortieren\n• Zeit-Assistent: „Ende spätestens 12 Uhr“ – Turnierkompass schlägt passende Modi, Spielzeiten und Felder vor\n• Spielplan mit Feldern, Anstoßzeiten und Schiedsrichtern, Spielzettel als PDF zum Ausdrucken\n• Turniervorlagen: bewährte Einstellungen für das nächste Turnier übernehmen\n\nWÄHREND DES TURNIERS\n• Turnieruhr für alle Felder mit Signal – Schiri-Pfiff, Schiffshorn, Gong oder eigener Ton, auch bei gesperrtem Bildschirm\n• Ergebnisse mit einem Tippen eintragen, Live-Tabellen mit allen Entscheidungskriterien (Punkte, Tordifferenz, direkter Vergleich)\n• Torschützenliste mit Torschützenkönig und Fairplay-Wertung\n• Finalrunde wird automatisch aus den Gruppentabellen gefüllt\n• Beamer-Modus: Spiele, Uhr und Tabellen für Zuschauer und Eltern auf der Leinwand\n• Turnier per Datei oder QR-Code an ein zweites Gerät übergeben – ohne Internet\n\nFÜR SCHULE, JUGEND UND KINDERFUSSBALL\n• Kinderfußball-Modus für Spielfeste (Bambini, F-Jugend, E-Jugend): Gewinner steigen ein Feld auf, Verlierer ab, faire Pausen für alle\n• Teams aus der Klassenliste: ausgeglichen nach Stärke oder gemischt – ideal für den Sportunterricht und Bundesjugendspiele-Tage\n• Urkunden als PDF oder mit eigener Word-Vorlage, mit Fotos und Vereinswappen – für Platzierung, Torschützenkönig und Teilnahme\n• Siegerehrung mit Platz-für-Platz-Enthüllung, Fanfare und Siegerpodest\n\nLEICHT ZU LERNEN\n• Kurze Einführung beim ersten Start\n• Beispielturnier zum Ausprobieren: ein fertiges Hallenturnier mit Tabellen und Torschützen – zählt nicht als dein Gratis-Turnier\n\nPRIVAT UND OFFLINE\nKein Konto, keine Werbung, keine Datensammlung. Alle Daten bleiben auf deinem Gerät, eine Sicherung als Datei ist jederzeit möglich. Turnierkompass funktioniert komplett ohne Internet – auch in der Sporthalle ohne Netz.\n\nDEUTSCH UND ENGLISCH\nDie App wechselt per Flagge zwischen Deutsch und Englisch, Hell- und Dunkelmodus inklusive.\n\nPREIS\nDas erste Turnier mit Spielplan ist kostenlos und hat alle Funktionen. Danach schaltet Turnierkompass Pro als Einmalkauf (kein Abo) beliebig viele Turniere frei.",
+  "fileSizeBytes": "4320256",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Sport",
+   "Produktivität"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/80/03/06/800306b8-53c6-62cf-9c2f-a5ad216cfbee/01_plan.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/76/38/36763816-7108-80db-6809-ed70a9859324/02_table.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/60/0f/39600fa4-98ef-3158-00e6-905d21021bc7/03_clock.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f1/79/55/f1795588-e73f-0e91-ed86-da76de53805a/04_beamer.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/b1/16/f0b1168e-3e29-f244-1bb5-58ded8339558/05_podium.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/60/f5/9560f5be-33dd-b9e7-fdf5-bbd22d92a061/06_scorer.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/87/33/ce8733e3-ccfd-f922-af75-05f37a0a17aa/07_setup.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/0b/6a/1a0b6acb-1a27-974f-bca6-cf7b0a863792/08_home.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN",
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/a6/56/7ea65673-8848-1474-f28c-b05c216dd4f7/01_plan.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/f8/2e/c0f82efd-ca0a-2daf-541a-ec75c4b1dd31/02_table.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/ca/3e/08ca3ea5-44a9-eb08-abcb-75812c8b4c60/03_clock.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/cd/3d/c4cd3da8-8c71-696a-4528-2c09144ec8a0/04_podium.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/63/8b/9f/638b9fab-fac7-9b24-775d-5c48c3b028ad/05_scorer.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/60/a1/3a60a109-21d8-09a7-603c-2b63aad333cd/06_setup.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/d2/7d/87d27d82-c0ac-f389-4852-f58a52dbb48f/07_home.png/320x480bb.jpg"
+  ],
+  "trackId": 6827714338,
+  "trackName": "Turnierkompass – Turnierplaner",
+  "version": "1.2.1"
+ },
+ "6827914357": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/01/8f/83/018f83f4-b2da-42fd-97aa-440d9c1dfc70/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-17T18:19:32Z",
+  "description": "Warum darf man auf beiden Seiten 3 abziehen? Am Waagemodell sieht man es: Eine Gleichung ist eine Waage im Gleichgewicht. Was du an der Waage tust, steht gleichzeitig als Äquivalenzumformung in mathematischer Schreibweise daneben.\n\nLERNPFADE – SELBSTSTÄNDIG ÜBEN\nZwei Lernpfade mit 20 Stationen, in der Reihenfolge des Schulbuchs: vom Lösen durch Probieren über Äquivalenzumformungen bis zu Klammern, Sonderfällen und Sachaufgaben – bei den Gleichungssystemen vom Lösungspaar über Gleichsetzungs-, Einsetzungs- und Additionsverfahren bis zur Sachaufgabe. Jede Station beginnt mit Merkkasten und Beispiel und zeigt nur die Werkzeuge, die gerade gebraucht werden. Gestufte Tipps helfen weiter, die Lösung gibt es erst nach einem eigenen Versuch. Jeder Pfad endet mit einem Abschlusstest.\n\nGLEICHUNGEN LÖSEN – FREI AN DER WAAGE\n• Kugeln und x-Blöcke auf die Schalen legen und wegnehmen – im geführten Modus ändern sich beide Seiten gleich\n• Haufen mit Finger oder Stift einkreisen: So wird das Teilen durch 3 sichtbar\n• Im klassischen Modus kippt die Waage, wenn nur eine Seite verändert wird – aus der Gleichung wird eine Ungleichung\n• Jede Umformung wird notiert („| − 2“, „| : 3“)\n• Zufallsaufgaben in vier Stufen, eigene Gleichungen eintippen (z. B. 2(x + 3) = 4x − 2)\n• Lösung mit dem Regler ausprobieren, Probe in der Ausgangsgleichung\n\nLINEARE GLEICHUNGSSYSTEME MIT ZWEI WAAGEN\nEinsetzen, Gleichsetzen und Addieren werden an zwei Waagen anschaulich – und gleichzeitig symbolisch mitgeschrieben.\n\nFÜR DEN UNTERRICHT\n• Präsentationsmodus für Beamer und digitale Tafel\n• Arbeitsblätter als PDF (mit und ohne Lösung) zum Teilen, Speichern und Drucken\n• Übersicht typischer Stolperstellen einer Sitzung\n• Sachkontexte Marktstand und Streichhölzer\n• Hinweise fragend oder direkt\n• Drei Waagen-Stile: Comic, klassisch, realistische Laborwaage\n• Antikugeln für negative Zahlen und ein Kalkül-Modus für den Übergang zum formalen Rechnen\n\nKOSTENLOS UND VOLLVERSION\nKostenlos: Waage aufbauen und umformen, Zufallsaufgaben, Lösung prüfen und die erste Station jedes Lernpfads. Die Vollversion (einmaliger Kauf, kein Abo) schaltet alle weiteren Lernpfad-Stationen, zwei Waagen für Gleichungssysteme, den Präsentationsmodus, Arbeitsblätter, Stolperstellen, Sachkontexte und die realistische Waage frei.\n\nFÜR SCHULEN\nSchulen mit verwalteten iPads (Apple School Manager) nehmen „Waagemodell Schule“: alle Funktionen ohne In-App-Kauf, mit Bildungsrabatt ab 20 Lizenzen.\n\nDATENSCHUTZ\nKein Konto, keine Werbung, keine Datensammlung. Die App funktioniert vollständig offline. Lernfortschritt und Einstellungen bleiben auf dem Gerät.\n\nEntwickelt von einem Fachseminarleiter Mathematik für den Unterricht der Sekundarstufe I. Deutsch und Englisch – umschaltbar direkt auf der Startseite.",
+  "fileSizeBytes": "2910208",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/3e/8c/ff3e8c65-e07f-2508-47bc-688d7d15c14f/01.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/0c/c4/c70cc435-db54-f588-4d6b-edda0439947e/02.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2b/81/5e/2b815e35-d29f-78a5-a658-728299922657/03.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/d6/81/51d6815f-49f3-1ecd-c267-a3acb2238220/04.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/e3/7d/06e37d07-c6d4-cc3f-a051-60ccebe2e6ee/05.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/43/f3/3b/43f33b64-ccf5-120b-eb50-5fd5eed16263/06.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/be/11/e6be11b1-04ca-6828-b83a-b40a0185efe8/07.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/2b/a3/7f2ba356-afc7-1489-7136-faa38f891a98/08.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/58/aa/7f58aaaf-0e07-dd0b-54a7-bf7507b37957/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/54/5d/a6545d8f-b39b-712c-96b7-0d17a9526f8b/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/95/af/d595afc6-3c16-c3db-e4ea-cf0a71d6da04/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/81/e6/a881e687-2a53-268e-6b5a-b119753a8843/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/b7/f9/1fb7f977-9eed-99ec-8577-b5bc977e2158/05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/f3/b7/2df3b78f-e98e-5fc3-beff-3e226aa5433c/06.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a7/f3/d2/a7f3d2b1-1cc9-1b60-2a41-6605fc98b6a2/07.png/320x480bb.jpg"
+  ],
+  "trackId": 6827914357,
+  "trackName": "Waagemodell – Gleichungen",
+  "version": "1.0"
+ },
+ "6827935615": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fc/0b/4b/fc0b4ba8-405d-8cdd-b536-b7e2b11d34be/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-20T19:14:19Z",
+  "description": "Anschauen. Merken. Nachzeichnen.\n\nLinks erscheint eine Figur, rechts zeichnest du sie mit dem Finger oder dem Apple Pencil nach. Tippst du auf „Fertig“, legt Drawmory beide Zeichnungen übereinander und zeigt dir auf den Prozent genau, wie gut du getroffen hast. Grün liegt auf der Linie, gelb knapp daneben, rot daneben.\n\nSo einfach der Einstieg ist – die Welten werden schnell kniffliger:\n\n• Erste Linien: Die Vorlage bleibt stehen, Kästchen zählen hilft.\n• Auf Zeit: Nur 10, 7 oder 5 Sekunden ab dem ersten Strich.\n• Aus dem Gedächtnis: Die Figur verschwindet nach ein paar Sekunden.\n• Maßstab: Doppelt oder halb so groß zeichnen. Das Raster der Vorlage verrät, wie groß.\n• Spiegeln und Drehen: Spiegelbild oder gedrehte Figur – nur im Kopf.\n• Profi, Meisterstücke und Alles zusammen: Stern, Spirale, Würfel, Haus vom Nikolaus in einem Zug und mehr.\n\nMEHRSPIELER\nZwei bis vier Personen spielen an einem Gerät. Alle zeichnen dieselbe Figur, dazwischen wird das Gerät weitergegeben. Am Ende stehen alle Zeichnungen nebeneinander auf dem Siegertreppchen.\n\nEIGENE VORLAGEN\nZeichne eigene Figuren mit Linien oder freihand und teile sie per QR-Code, Link oder Bild – auch als Paket mit bis zu 20 Vorlagen in einem einzigen QR-Code. Ideal für die Schule: Die Lehrkraft zeigt den Code, die Klasse scannt und spielt sofort.\n\nFREIES SPIEL\nFigur und Regeln selbst wählen: Sichtzeit, Zeichenzeit, Größe, Spiegeln, Drehen, Raster und Lineal-Hilfe.\n\nFAIR UND WERBEFREI\n• Keine Werbung, kein Konto, kein Tracking\n• Läuft vollständig offline\n• Deutsch und Englisch, heller und dunkler Modus\n\nKOSTENLOS ANFANGEN\nGratis spielbar sind die Welten „Erste Linien“ und „Auf Zeit“ (11 Level), das freie Spiel, Mehrspieler zu zweit sowie geteilte Vorlagen. Die Vollversion schaltet per einmaligem In-App-Kauf alle Level, Mehrspieler für bis zu vier Personen und den Vorlagen-Editor frei – ohne Abo.\n\nDrawmory trainiert genaues Hinsehen, räumliches Vorstellungsvermögen und das Gedächtnis – und macht dabei einfach Spaß.",
+  "fileSizeBytes": "1822720",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Spiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d7/29/c3/d729c34a-a530-4d60-ddf0-d955ddcb4d6f/01-drawing.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/8d/55/968d556e-c669-cda9-a4a2-5ea87b444cf8/02-result.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/26/69/77/2669770c-3737-9925-d282-209627f22144/03-memory.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/32/c6/0332c662-f31a-1d95-4a11-5d6ff2060ff2/04-scale.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2c/9b/7e/2c9b7e84-f3c0-876c-3cd2-c8997a7a7398/05-mirror.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/61/7d/91/617d913a-d9a2-59e4-1e2d-82ba461d631c/06-multiResult.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c0/ed/0d/c0ed0d3c-6178-8e60-a5d8-f2fea6e03cd9/07-share.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/86/6e/99866e79-32a2-818c-1351-e42eb39ed452/08-levels.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/0d/89/2d0d89ba-d9b3-4cc2-3301-de2dde492b74/01-drawing.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/22/93/2a/22932a0e-ad09-30c9-47a2-468f0bab11ac/02-result.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/93/25/fb932546-83de-8ee6-3dbd-ae3f9de96809/03-memory.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/8b/4e/118b4e37-cdb2-4efe-833e-9ee681b99d60/04-scale.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/3b/af/af3baf66-8fcb-0da1-f5df-5652f1b01142/05-mirror.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/24/78/51247879-10d5-2074-255b-b8a5edff03a7/06-multiResult.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/94/26/149426ea-f888-cfa3-6cfa-f61ece445e57/07-share.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/e4/3d/0ee43df1-12eb-6847-b335-b67709af76e5/08-levels.png/320x480bb.jpg"
+  ],
+  "trackId": 6827935615,
+  "trackName": "Drawmory",
+  "version": "1.0.2"
+ },
+ "6829524866": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/04/3a/26/043a2600-d71f-0f39-b74f-90adfdb0f108/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-15T03:21:20Z",
+  "description": "MatheSnack bringt Schwung in den Stundenbeginn – auf zwei Wegen: Die Lehrkraft zeigt einen QR-Code am Beamer, die Klasse scannt und spielt sofort auf den eigenen Geräten, alle mit denselben Aufgaben. Oder alle machen ganz ohne Schülergeräte mit: Aufgaben am Beamer, Antworten auf dem Zettel, Auflösung mit Bewegung.\n\nPER QR-CODE – JEDE/R SPIELT IN DER APP\n• Kopfrechen-Sprint – so viele Aufgaben wie möglich, bevor die Zeit abläuft\n• Fehlersuche – welche Rechnungen sind falsch?\n• Memory – Aufgabe und Ergebnis als Paar finden\n• Domino – die Kette vom Start bis ins Ziel legen\n• Zuordnen – Paare verbinden, auch Graph und Gleichung\n• Kopfrechen-Bingo – der Beamer zeigt Aufgaben, jede Karte ist anders\n• Schiffe versenken – Koordinaten ansagen und treffen\n• Stationen-Rallye – QR-Karten im Raum, jede Station liefert einen Buchstaben des Lösungsworts\n\nAM BEAMER – ALLE MACHEN MIT, AUCH OHNE SCHÜLERGERÄTE\n• Kopfrechen-Runde – Aufgaben am Beamer, Antworten auf dem Zettel, Auflösung mit Bewegung\n• Bingo mit Papierkarten – jede gedruckte Karte ist anders, die App prüft sie über die Nummer\n• Move & Brain – Bewegungspause mit Mathe am Beamer\n• Schiffe versenken – Klasse gegen Lehrkraft\n• Zettelvorlagen als PDF – Antwortzettel und leere Bingo-Karten zum Kopieren\n\nTHEMEN\nEinmaleins und Teilen, ganze Zahlen, Brüche und Dezimalzahlen, Prozentrechnung, Potenzen und Wurzeln, Terme, lineare Gleichungen, lineare und quadratische Funktionen sowie Aufgabenbanken für die Klassen 7 bis 10.\n\nDATENSCHUTZ\n• Kein Konto, kein Server, keine Werbung, kein Tracking\n• Die Kamera liest nur QR-Codes – das Bild verlässt das Gerät nicht\n• Schülerinnen und Schüler spielen immer kostenlos und sehen keine Kaufangebote\n• Schülergerät-Modus mit PIN für Klassen-iPads\n\nFÜR LEHRKRÄFTE\nKopfrechen-Sprint, Fehlersuche und Memory sind für die Klasse kostenlos, die Zettelvorlagen ebenso. Das Lehrkraft-Paket (einmaliger Kauf) schaltet alle weiteren Klassenspiele frei; jedes lässt sich vorher dreimal ausprobieren. Mit der Familienfreigabe gilt der Kauf auch auf deinen anderen Geräten.\n\nZum Üben ohne Code sind die Spiele unter „Selbst üben“ für alle kostenlos.\n\nMatheSnack gibt es auf Deutsch und Englisch, im hellen und dunklen Design.",
+  "fileSizeBytes": "2356224",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Spiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/3e/ad/323eadf8-6de4-8c32-3d47-0de79a194d33/ipad-de-7.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/4e/22/8e4e22d1-d901-7235-e8ea-35f0afe0e7d2/ipad-de-1.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/8b/d8/198bd8cc-17fe-73c0-f501-17fd7a52faf6/ipad-de-2.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c7/a2/b5/c7a2b5f0-93e0-448e-209f-eaaf2bc911b1/ipad-de-3.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6c/f1/48/6cf148b0-f8d9-7ef4-5b59-25b16c2f4272/ipad-de-4.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/ec/87/6aec8713-bd94-567b-4a11-acca3e5eb57e/ipad-de-5.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/bb/99/54bb99ab-e283-6035-86a6-67ae7e356599/ipad-de-6.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/e6/69/3ce669a9-a120-9e98-faa6-d0b78bf4a0b7/iphone63-de-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b7/e0/d2/b7e0d209-c91f-29af-7896-b8bce0b1bb41/iphone63-de-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/a1/1d/5fa11d12-1729-4a94-76f1-7d1a841e05f8/iphone63-de-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/14/3f/24/143f24ec-1897-6938-1e04-295132fadaa4/iphone63-de-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/4b/89/b24b89c4-c942-9093-9101-d4777ace1cfb/iphone63-de-5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/35/dd/4e35ddfc-80ca-f32b-39f1-1832a3ca7d61/iphone63-de-6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1c/3b/4f/1c3b4f3d-5996-b04b-4da0-f061a45eca2d/iphone63-de-7.png/320x480bb.jpg"
+  ],
+  "trackId": 6829524866,
+  "trackName": "MatheSnack",
+  "version": "1.2.0"
+ },
+ "6835606868": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/0c/55/5d0c55ee-bd09-130c-f9dd-6a59c9a2820f/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-16T17:41:14Z",
+  "description": "Zirkelwerk Schule ist die Edition für Schulen: Alle Funktionen sind enthalten, es gibt keine In-App-Käufe und keine Werbung. Schulen können die App über Apple School Manager in größerer Stückzahl kaufen und per MDM auf die Geräte verteilen – ab 20 Lizenzen zum halben Preis.\n\nZirkelwerk bringt das Geometrieheft auf iPad und iPhone: Karopapier, Zirkel, Geodreieck, Lineal und Parabelschablone – so maßstabsgetreu, dass bei 100 % Zoom 1 cm auf dem Bildschirm 1 cm in echt ist. Entwickelt von einem Mathematiklehrer für den Geometrieunterricht der Sekundarstufe I.\n\nIDEAL FÜR DIE DIGITALE TAFEL\nKonstruktionen mit Zirkel und Geodreieck direkt am Beamer, Smartboard oder Display vorführen – auch dort, wo es keine klassische Tafel mehr gibt. Im Präsentationsmodus entsteht die Konstruktion Schritt für Schritt und gut sichtbar, jeder Schritt groß beschriftet. So eignet sich Zirkelwerk besonders für Erarbeitungs- und Sicherungsphasen: gemeinsam nachvollziehen, die Beschreibung festhalten und als PDF oder per QR-Code an die Klasse weitergeben.\n\nKONSTRUIEREN WIE IM HEFT\n• Zirkel: Spitze einstechen, Radius aufziehen oder abgreifen, Bogen drehen – den Radius auf Wunsch auch eintippen\n• Geodreieck mit Millimeter- und Gradskala, Lineal mit 20 cm\n• Parabelschablone – die Normalparabel y = x² mit 1 cm Einheit anlegen, drehen und sauber entlangzeichnen. Ideal für quadratische Funktionen ab Klasse 8\n• NEU: Winkelfunktionen-Schablone – Sinuskurve über eine volle Periode und Tangenskurve als Schlitze zum Entlangzeichnen, 1 cm als Einheit, oben eine Winkelskala in Bogenmaß und Grad\n• Punkte rasten in Schnittpunkte und Endpunkte ein, Längen auf ganze Millimeter, Winkel auf ganze Grad\n• Apple Pencil zeichnet, Finger verschieben und zoomen, der Handballen stört nicht\n• Beschriften, Texte, Farben, Textmarker, Radierer und Rückgängig\n• Bilder einfügen, zum Beispiel eine Aufgabe aus dem Schulbuch\n\nKONSTRUKTIONSBESCHREIBUNG UND WIEDERGABE\n• Zirkelwerk erkennt aus der Zeichnung, was konstruiert wurde, und schreibt die Schritte in Befehlsform mit\n• Wiedergabe: Die Konstruktion entsteht Schritt für Schritt neu – Zirkel, Geodreieck und Parabelschablone bewegen sich dabei sichtbar\n• Schritte vorlesen lassen und als Lückentext ausdrucken – hilfreich für die Sprachförderung\n\nPRÄSENTIEREN\n• Präsentationsmodus: ruhige Oberfläche ohne Leisten, Linien und Beschriftung kräftiger\n• Schritt für Schritt vorführen – per Tippen, Pfeiltaste oder Presenter, der aktuelle Schritt steht groß dabei\n• Zeigestift: zeigen, ohne Spuren zu hinterlassen\n• Läuft mit normaler Bildschirmspiegelung (AirPlay, HDMI)\n\nLABOR\n• NEU: Übungen zum Kennenlernen – kurze Anleitungen und Grundübungen zu Geodreieck, Zirkel und Parabelschablone. Die App prüft die Konstruktion, gibt Hilfen und führt die Lösung vor\n• Kongruenzsätze SSS, SWS, WSW und SsW mit eigenen oder zufälligen Werten, Planfigur und Prüfung der Zeichnung\n• Grundkonstruktionen: Mittelsenkrechte, Winkelhalbierende, Lot, Senkrechte, Parallele, Umkreis, Inkreis und Thaleskreis\n• Gestufte Hilfen: Denkanstoß, nächster Schritt, Geisterbild, Lösung\n• Körper und Netze: Würfel, Quader, Prismen, Pyramiden, Tetraeder, Oktaeder, Zylinder, Kegel und Kugel – drehen, falten, Oberfläche und Volumen, kongruente Flächen farbig\n• Alle 11 Würfelnetze und das Quiz „Ist das ein Würfelnetz?“\n\nFÜR DEN UNTERRICHT\n• Aufgaben als QR-Code zeigen: Die Klasse scannt mit der Kamera und arbeitet sofort auf dem eigenen Blatt – auch mit handschriftlichen Notizen\n• Ergebnisse kommen als QR-Code zurück, die Lehrkraft sieht die Auswertung der ganzen Klasse\n• PDF-Export in Originalgröße, auf Wunsch mit Karo und Konstruktionsbeschreibung\n• Netze mit Klebelaschen zum Ausdrucken und Basteln\n• Video der Wiedergabe für Erklärvideos und Lernplattformen\n• Ordner und Sicherung aller Blätter\n\nDATENSCHUTZ\nKeine Werbung, kein Konto, kein Tracking. Alle Blätter bleiben auf deinem Gerät.",
+  "fileSizeBytes": "1847296",
+  "formattedPrice": "4,99 €",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/8b/46/428b46af-76f5-93a2-fee1-f69d9cae9a99/01-construct.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/3d/2c/e53d2c4d-bff4-a229-ccc5-c4b8b967f37a/02-parab.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/48/96/684896fd-6f6e-be4f-96f2-d24740bceef1/03-exercises.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/05/78/db/0578db38-4c4f-94d2-072e-d3b19c1597d2/04-present.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/20/8a/d9/208ad952-7c74-0f02-2c38-6527e12c791a/05-playback.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/89/13/a7/8913a733-8933-e817-ac61-e2f7cab3f2dc/06-hints.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/4f/6c/634f6c7d-db9b-d3ce-5886-27931f2a049a/07-solids.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/76/82/ae768286-7cf8-3eea-18d6-272e1bbaf379/08-qr.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/0f/7f/e20f7f0e-151a-f5ca-cf04-b5e0f08a51cd/09-results.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/b6/01/91b6010a-a49b-21db-1d56-95e58e787be0/10-extras.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN",
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/c1/aa/51c1aa61-2db8-8094-56a7-a2bdf9d20694/01-construct.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2e/b2/e8/2eb2e8fd-bfa4-6613-5510-90e211cb7e66/02-parab.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/97/0b/0a970b24-fa1e-5c0e-11dd-3224990fd650/03-exercises.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5a/6a/ff/5a6aff6f-a2f1-9fc3-f226-d5082e5a734c/04-present.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/21/f2/08/21f2085f-0c98-51ff-adc7-913a95b4c528/05-playback.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a3/ee/dd/a3eedda5-6d21-cb48-8dfc-12da270a3cdc/06-hints.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bd/52/23/bd5223c1-f6a4-c1a2-9c39-431612503c16/07-solids.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/5f/e9/7d5fe908-141d-d2c1-8f24-ee84ad12abeb/08-qr.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/84/44/ec844417-453a-3a94-0476-96cbbaa4c0bf/09-results.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/85/a8/fc/85a8fcf6-526d-826d-c51e-78bd7fd83362/10-extras.png/320x480bb.jpg"
+  ],
+  "trackId": 6835606868,
+  "trackName": "Zirkelwerk Schule – Geometrie",
+  "version": "1.0.10"
+ },
+ "6836240308": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/13/6b/79136ba3-f843-d6c5-81fa-de93925167a7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-30T16:55:52Z",
+  "description": "Die App ist auf Deutsch.\n\nDer Wechsel von der Grundschule zur weiterführenden Schule ist ein großer Schritt. Mathe-Jahrmarkt hilft Kindern am Ende von Klasse 4 und am Anfang von Klasse 5, sicher anzukommen: mit kurzen Spielrunden an bunten Buden statt mit Arbeitsblättern.\n\nWAS DEIN KIND ERLEBT\nEin Jahrmarkt mit sechs Plätzen und 30 Buden, jede mit Spielrunden zu zehn Aufgaben in Bronze, Silber und Gold. Die eigene Figur läuft über die Wege, Karussells drehen sich, an den Essbuden gibt es für ein paar Taler Popcorn oder Zuckerwatte. Ein Lageplan zeigt alles auf einen Blick, Eichhörnchen Flinka führt beim ersten Start herum. Nach einem Fehler zeigt die Hilfe in zwei Schritten mit Bildern, wie es geht; danach kommt eine ähnliche Aufgabe. Alles kann vorgelesen werden. Am Riesenrad leuchtet für jede geschaffte Bude eine Gondel. Dazu: Tagesaufträge, Blitzrechnen, Knobelzelt, Rätsel der Woche und 45 Sammelkarten mit Mathe-Fakten.\n\nWAS GEÜBT WIRD\nDie Aufgaben folgen dem Kerncurriculum Mathematik der Grundschule in Niedersachsen und passen zu den Lehrplänen anderer Länder. Jeder Platz steht für einen Kompetenzbereich:\n• Zahlen und Operationen (Zahlengasse): Einmaleins, Stellenwerte bis zur Million, Gleichungen an der Waage, halbschriftliches und schriftliches Rechnen, Fehler finden als Detektiv\n• Größen und Messen (Größenmarkt): Geld, Uhrzeit und Zeitspannen, Schätzen, Einheiten umrechnen, Umfang, Planquadrate und Maßstab\n• Raum und Form (Spiegelzelt): Achsensymmetrie, Würfelnetze, Figuren und Körper, Bandornamente, Würfelgebäude mit Bauplänen, Wege nach Befehlen\n• Muster und Strukturen (Musterbahn): Zahlenfolgen, Rechenmauern, Sachaufgaben mit Mustern\n• Daten und Zufall (Forschergasse): Strichlisten und Diagramme, sicher, möglich oder unmöglich, Chancen am Glücksrad\nDer Sternenmarkt auf dem Hügel blickt auf Klasse 5: schriftliche Division, Brüche, Dezimalzahlen. Im Knobelzelt geht es ums Problemlösen, etwa „Finde drei Malaufgaben mit dem Ergebnis 24“.\n\nDIE BAUINSEL\nMit verdienten Blöcken bauen Kinder in einer eigenen Inselwelt; die erste Insel mit großer Wiese ist kostenlos. Mit dem Zusatzpaket kommen weitere Inseln mit Brücken, Strand, Bauland und Wüste dazu, über 50 Dinge vom Bett bis zum Trampolin, Tiere, Tag und Nacht. 16 Bauaufträge auf eigenen kleinen Inseln verbinden das Bauen mit Mathematik, etwa ein Quader aus 3 · 2 · 2 Blöcken. So wächst die Raumvorstellung nebenbei.\n\nINDIVIDUELL STATT GLEICH FÜR ALLE\nDie App merkt sich, was sicher sitzt, und bringt öfter, was noch wackelt. Typische Fehler wie ein vergessener Übertrag werden erkannt. Was danebenging, kommt im Fundbüro nach 1, 3 und 7 Tagen mit neuen Zahlen wieder. Geschwister spielen mit eigenen Profilen auf einem Gerät, wechseln mit einem Tipp und treten im Duell gegeneinander an.\n\nKURZ ÜBEN STATT ENDLOS SPIELEN\nMathe-Jahrmarkt will nicht möglichst lange laufen, sondern gut genutzt werden. Nach 20 Minuten am Tag schlägt Flinka freundlich eine Pause vor, nie mitten in einer Runde; Eltern stellen die Dauer selbst ein. Sind die Tagesaufträge erledigt, ist für heute Schluss. Keine Tagesserien, die reißen, keine Lockangebote, keine Kaufaufforderungen an Kinder.\n\nFÜR ELTERN\nIm geschützten Elternbereich sehen Sie, wie lange und was geübt wurde und welche Bereiche schon sicher sitzen. Der Bericht lässt sich als PDF weitergeben, zum Beispiel an die Lehrkraft. Neue Profile legen nur Eltern an.\n\nOHNE WERBUNG, OHNE KONTO, OHNE DATEN\nKeine Werbung, kein Konto, keine Tracker. Alles bleibt auf dem Gerät.\n\nKOSTENLOS UND ZUSATZPAKET\nKostenlos: Bronze an 27 Buden, Tagesaufträge, Blitzrechnen, Knobelzelt, Rätsel der Woche, Fundbüro, Duell, Sammelalbum, Bauplatz, die erste Insel der Bauinsel und Wochenbericht. Zusatzpaket (einmalig 3,99 €, kein Abo, mit Familienfreigabe): Silber und Gold, Jahrmarkt-Check, ausführliches Lernprofil mit Tipps für zu Hause, Sternenmarkt mit drei Bonusbuden, alle weiteren Inseln mit Bauaufträgen und Tieren.\n\nEntwickelt von einem Fachseminarleiter für Mathematik.",
+  "fileSizeBytes": "12342272",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Bildung",
+   "Spiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/4e/ef/d14eef3f-f7fd-d328-70f7-142f21c57557/ipad-1.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/ea/74/2aea74da-f667-a2c1-df8c-9fadcf285736/ipad-2.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/96/e8/5b/96e85bbb-cb1c-9e1c-6a6a-28efbbba0418/ipad-3.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/6e/40/456e409a-2416-bd27-7413-2d94d52e4f59/ipad-4.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/64/78/896478ac-00bf-9a37-b17c-869f6a17298b/ipad-5.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2b/58/80/2b5880d1-4fa8-9ed9-7568-baa3c8d2aaaf/ipad-6.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3d/cb/ff/3dcbfff7-05c5-1b59-b800-33ff1efe543c/ipad-7.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/ae/87/0cae879d-7c39-d63f-b1bf-8e00bcee0f7c/ipad-8.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/5b/f9/945bf955-67d3-63ad-f25f-622531d6b9e0/ipad-9.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/e9/9e/14e99e72-621e-e83b-d431-a2a9ac01854a/iphone-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/9f/f1/579ff1da-786c-abb4-2b68-292b51b46707/iphone-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/a1/0b/69a10b61-5f01-dc45-105b-6bf0ca31cc64/iphone-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/ac/57/05ac572b-bcb8-6a99-277a-a0a933f409f8/iphone-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/75/6d/b3/756db369-af3a-2694-ec71-918a08bfbf1e/iphone-5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/99/45/4c/99454c6e-ac34-5e01-067c-fa3eaaca4a4f/iphone-6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/ff/cd/f4ffcd3f-2d90-98ad-4f24-1f297150ec47/iphone-7.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/d2/34/23d23448-b92b-9224-5356-259111cda9b3/iphone-8.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/b2/e5/67b2e5f6-bc35-2452-6708-e4e1d407c402/iphone-9.png/320x480bb.jpg"
+  ],
+  "trackId": 6836240308,
+  "trackName": "Mathe-Jahrmarkt",
+  "version": "0.20.2"
+ },
+ "6838463771": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/6b/5b/d86b5b6c-349f-c798-8629-3d021cfa314f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-24T21:40:13Z",
+  "description": "Mathe-Jahrmarkt Schule ist die Version des Mathe-Jahrmarkts für schuleigene iPads. Kinder am Ende der Grundschule und am Anfang der weiterführenden Schule üben auf einem Jahrmarkt mit 30 Buden: vom Einmaleins über Stellenwerte und schriftliches Rechnen bis zu Größen, Geometrie, Mustern sowie Daten und Zufall. Grundlage ist das Kerncurriculum Mathematik Grundschule Niedersachsen; die Aufgaben passen zu allen Bundesländern.\n\nFÜR DIE KINDER\n• Bis zu 32 Kinder auf einem iPad, jedes mit eigener Eintrittskarte und einem Bildpasswort aus drei Jahrmarkt-Bildern\n• Alles enthalten, kein Zusatzkauf: Bronze, Silber und Gold an allen Buden, Jahrmarkt-Check, Sternenmarkt mit Brüchen, Dezimalzahlen und schriftlicher Division, die ganze Bauinsel\n• Bei Fehlern hilft Flinka in kleinen Schritten, danach kommt eine ähnliche Aufgabe\n• Das Fundbüro holt falsch gelöste Aufgaben nach 1, 3 und 7 Tagen zurück\n• Pausen-Erinnerung nach einstellbarer Zeit\n\nFÜR LEHRKRÄFTE\n• Lehrerbereich mit PIN: Klassen anlegen, Namensliste einfügen, Bildpasswörter als Kärtchen drucken – für jüngere Kinder auch Anmelden ohne Passwort\n• Klassenübersicht mit Ampel je Kompetenzbereich, häufigen Fehlermustern, Stand je Bude und der Entwicklung im Jahrmarkt-Check (vorher – nachher)\n• Einzelbericht für jedes Kind; beides auch als PDF\n• Aufträge an die Klasse oder an einzelne Kinder, direkt aus der Auswertung; die Kinder sehen ein blaues Fähnchen an der Bude\n• Bauinsel im Unterricht steuerbar: immer offen, nach jeder Übungsrunde 10 Minuten oder geschlossen\n• Klassenliste und Ergebnisse zwischen den iPads weitergeben, zum Beispiel per AirDrop – verschlüsselt mit der Lehrer-PIN\n• Kurzanleitung und Elternbrief zum Ausdrucken\n• Verfahren der schriftlichen Subtraktion wählbar, wie in der Fachkonferenz festgelegt\n\nDATENSCHUTZ\nKeine Konten, keine Server, keine Werbung, kein Tracking, keine In-App-Käufe. Alle Daten bleiben auf den iPads der Schule. Ein Vertrag zur Auftragsverarbeitung ist nicht nötig, weil keine Daten beim Anbieter ankommen.\n\nFÜR SCHULEN\nErwerb über Apple School Manager. Ab 20 Lizenzen gilt der halbe Preis. Die App läuft auf dem iPad, im Hoch- und Querformat.",
+  "fileSizeBytes": "12116992",
+  "formattedPrice": "6,99 €",
+  "genres": [
+   "Bildung",
+   "Spiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/ee/e8/80eee87a-441f-aea0-7968-003f73524afa/ipad-quer-1.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/48/88/c048881b-dc90-2988-245b-99a0153e9420/ipad-quer-2.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/f0/64/25f064d6-7c97-bc87-cce7-9f2076f7c006/ipad-quer-3.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/3f/db/b83fdb64-7519-8e96-88c2-a62f3502fe41/ipad-quer-4.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/c3/40/aec34050-adc5-312e-95e5-810c44436326/ipad-quer-5.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/96/e6/05/96e605bf-03f9-1538-0997-9084ed619ea4/ipad-quer-6.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3d/94/be/3d94be75-3e3c-4187-32e7-bdc18f01e9fe/ipad-quer-7.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7e/07/6e/7e076e37-7fcb-1ec2-1e11-416daf74a8a7/ipad-quer-8.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/3b/23/8b3b2338-f56a-f108-06ae-ea90b37ece14/ipad-quer-9.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [],
+  "trackId": 6838463771,
+  "trackName": "Mathe-Jahrmarkt Schule",
+  "version": "1.0"
+ },
+ "6838629715": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/53/f6/4853f6d8-bd57-3f96-7253-73d82df2bbcb/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-30T00:09:09Z",
+  "description": "Ein Handy, eine Runde, null Anmeldung: SneakPlay ist das Spiel zum Weiterreichen – für Partys und Spieleabende genauso wie für den Unterricht, Vertretungsstunden und Klassenfahrten. Spiel wählen, Namen oder Teams eintragen, Handy reihum geben, los!\n\nZWEI BEREICHE: FREIZEIT UND SCHULE\nIn der Freizeit gibt es Begriffe aus Alltag, Essen, Tieren, Musik, Sport und mehr. In der Schule gibt es Karten für Mathe, Deutsch und Englisch nach Klassenstufe sowie unterrichtstaugliche Themen und Missionen.\n\nSECHS SPIELMODI\n\nHochstapler\nAlle bekommen denselben geheimen Begriff – nur der Hochstapler nicht. Reihum nennt jeder ein passendes Wort. Wer blufft? Wird der Hochstapler entlarvt, darf er noch raten und den Sieg klauen. Er sieht die Kategorie, einen ähnlichen Begriff (und weiß selbst nicht, dass er der Hochstapler ist) oder gar nichts.\n\nErklär’s!\nBegriffe erklären, ohne die vier verbotenen Wörter zu sagen – in 2 bis 4 Teams auf Zeit.\n\nGeheime Missionen\nIhr plaudert über ein Thema – und fast jeder hat eine heimliche Aufgabe. Eine Person hat gar keine Mission und blufft nur. Findet sie!\n\nWort-Bombe\nAufgabe wie „Ein Tier“ oder „Eine Primzahl“: Begriff nennen, Handy weitergeben! Die Bombe tickt immer schneller. Einzeln oder in Teams.\n\nMenschen-Paare\nIhr seid die Karten: Die Sucher gehen raus, alle anderen bekommen eine geheime Karte – je zwei gehören zusammen. Plätze mischen, zwei Personen antippen, die beiden spielen vor. Paar oder nicht? Allein oder im Duell.\n\nKritzel-Post\nStille Post mit Stift: Eine Person zeichnet, die nächste sieht nur das Bild und rät, die übernächste zeichnet nur den Text … Am Ende wird die Kette aufgedeckt – und aus dem Marienkäfer ist ein Gebirge geworden.\n\nFÜR DEN UNTERRICHT\n• Mathe nach Leitideen mit Niveau für Klasse 5 bis 10, Deutsch (Grammatik, Texte & Literatur) und Englisch (die Karten werden auf Englisch erklärt – ein echter Sprechanlass)\n• Menschen-Paare: Bruch sucht Dezimalzahl, Aufgabe sucht Ergebnis, Vokabel sucht Übersetzung – ganz ohne Material\n• Zahlen-Hochstapler: Alle haben denselben Wert in anderer Darstellung (½, 0,5, 50 %) – wer nicht?\n• „Zum Nachlernen“: schwierige Begriffe nach jeder Erklär-Partie als Liste für die nächste Stunde\n• Klassen-Werkstatt: Gruppen erstellen Karten, die Lehrkraft sammelt sie per QR-Code in einer Liste\n• Eigene Karten per QR-Code oder Text weitergeben – ohne Server und Konto\n• Schulmodus mit PIN: ohne Kaufknöpfe, Bewerten und „Alles löschen“\n\nSO FUNKTIONIERT’S\n• Geheim aufdecken: Finger auf die Karte halten – beim Loslassen ist sie sofort wieder verdeckt\n• Gemeinsam oder geheim abstimmen\n• Auszeichnungen nach jeder Runde und ein Punktestand für den ganzen Abend\n\nINHALTE\nÜber 180 Begriffe in neun Kategorien, über 300 Erklär-Karten mit je vier verbotenen Wörtern, 40 Gesprächsthemen, 70 Missionen, über 130 Bomben-Aufgaben und über 150 Kartenpaare.\n\nGRATIS UND VOLLVERSION\nHochstapler ist dauerhaft gratis – mit allen Kategorien. Eigene Karten, QR-Austausch, Teams und Schulmodus sind ebenfalls frei. Die anderen fünf Spiele lassen sich je zweimal testen und mit der Vollversion (einmaliger In-App-Kauf, kein Abo) unbegrenzt spielen.\n\nDATENSCHUTZ\nKomplett offline, kein Konto, keine Werbung, kein Tracking. Namen, Punkte, Zeichnungen und eigene Karten bleiben auf deinem Gerät.\n\nFür 2 bis 16 Personen oder ganze Klassen in Teams. Auf Deutsch und Englisch, im hellen und dunklen Design.",
+  "fileSizeBytes": "2471936",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Spiele",
+   "Bildung",
+   "Wortspiele",
+   "Familie"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5c/a7/e7/5ca7e773-d3de-1acd-0eb8-ac85d8b7acff/ipad13-de-1.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/58/c8/fb58c806-7126-b05d-b0db-c5ec468d586b/ipad13-de-2.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/be/8f/b4/be8fb428-42f8-f6b4-f90c-fce22d99011d/ipad13-de-3.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/19/83/6819838e-c28e-a325-5d1a-96376bfcdfb0/ipad13-de-4.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/d1/a8/e6d1a8f2-b188-8e3e-a4b0-ce906153d8a2/ipad13-de-5.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/a4/c6/b6a4c6ad-fa1c-0a65-99c3-a012c22e2f83/ipad13-de-6.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d9/fa/fb/d9fafb8e-b0cb-048b-c1e5-ab203f5dca85/ipad13-de-7.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/ff/a0/78ffa0de-8ede-6e53-1b87-40640f159315/ipad13-de-8.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/13/ca/5f/13ca5fe4-111e-a76c-fb28-e56a3d72c285/ipad13-de-9.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/ae/21/f5ae2171-7103-f99a-1482-0f4fc5ab7666/ipad13-de-10.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/58/6e/25586e68-d498-57e8-905c-0c1c0a6eb7c5/phone63-de-1.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/79/a1/df79a16e-0aef-6761-37fd-6f7dc3678d82/phone63-de-2.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/aa/4c/aa/aa4caa36-7612-4636-5726-1b2216e519d4/phone63-de-3.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/33/05/ca33053d-04c3-1cfe-871f-41d739219aee/phone63-de-4.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/83/29/39832905-117e-452a-aa15-1fdf94aea0f9/phone63-de-5.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ee/2f/7cee2f44-9a44-3f0c-da12-b2267ddad73a/phone63-de-6.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/cb/f4/c4cbf41e-69ca-cc88-5bca-5d4d45835914/phone63-de-7.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/e1/ee/2ce1ee39-0f94-f601-17d8-58d83ac00be1/phone63-de-8.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/a6/d7/39a6d77f-0e37-2ceb-0e7a-3e612ab6988b/phone63-de-9.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1f/05/51/1f05510f-7f66-d877-a50e-f8eb44eea8c0/phone63-de-10.png/320x480bb.jpg"
+  ],
+  "trackId": 6838629715,
+  "trackName": "SneakPlay – Partyspiel",
+  "version": "1.1.0"
+ },
+ "6839307780": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/d8/63/5dd8630d-579a-8443-17d5-427ae779a365/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-14T18:51:33Z",
+  "description": "Der Computerraum ist belegt? Mit Bit für Bit lernen Schülerinnen und Schüler der Jahrgänge 9 und 10 Informatik trotzdem – selbstständig, spielerisch und in kleinen Schritten.\n\nZWÖLF THEMEN, 48 STATIONEN, 144 LERNEINHEITEN\n• Computer & Hardware: Eingabe- und Ausgabegeräte sortieren, einen PC zusammenbauen, der wirklich startet, Fehler finden, SSD und Festplatte vergleichen\n• Tabellenkalkulation: Zellbezüge, Formeln, Filtern und Sortieren, absolute Bezüge, das passende Diagramm\n• Sichere Passwörter: ein Passwort Regel für Regel bauen, Knack-Zeiten schätzen, Mythen prüfen\n• Blockprogrammierung: einen Roboter durchs Labyrinth steuern, Programme lesen, Fehler finden\n• Verschlüsselung: Caesar-Scheibe, Code knacken mit Häufigkeiten, Vigenère\n• Mikrocontroller: EVA-Prinzip, LED-Matrix, Wenn-dann-Regeln\n• Daten codieren: Binärkarten, Nachrichten in Bits, Farben mischen mit RGB\n• Wie das Internet funktioniert: Rollen im Netz, Paketreise, Netz-Quiz\n• Daten & Recht: Phishing erkennen, persönliche Daten, eigene Rechte\n• Algorithmen: klare Anweisungen, Reihenfolge, Flussdiagramme, Wiederholungen\n• Digitale Logik: UND, ODER, NICHT und XOR\n• KI verstehen: Muster, Trainingsdaten, Turing-Test, Ergebnisse prüfen\n\nJede Station dauert nur wenige Minuten. Merkkästen fassen das Wichtigste zusammen, Tipps helfen weiter, und für jede Station gibt es bis zu drei Sterne. Geräte und Bauteile erklären Info-Karten – die Einordnung finden die Lernenden selbst heraus.\n\nNEU AUF DER STARTSEITE\n„Weiterlernen“ führt zur nächsten offenen Station, „Gezielt wiederholen“ schlägt Stationen mit wenigen Sternen vor, und das Kurztraining mischt fünf Fragen aus verschiedenen Themen.\n\nDREI STUFEN\nJede Station gibt es in drei Stufen mit eigenen Aufgaben – zusammen 144 Lerneinheiten. „Einsteiger“ geht in kleinen Schritten, mit einfacher Sprache und kostenlosen Tipps – auch für schwächere Lernende gut machbar. „Fortgeschritten“ ist der Standard, „Profi“ bietet kniffligere Aufgaben. So passt die App zu allen Schulformen.\nAlle Lerneinheiten lassen sich beliebig oft wiederholen: Reihenfolge und Antworten werden neu gemischt, und die Sterne lassen sich verbessern.\n\nDREI ARTEN DER NUTZUNG\n• Einfach loslegen: ohne Profile und ohne Passwörter – sofort üben.\n• Zuhause: ein Profil pro Kind, auch mehrere Kinder an einem Gerät. Im Elternbereich sehen Sie den Fortschritt jedes Kindes und können Passwörter zurücksetzen.\n• Schule: Mehrere Kinder können sich ein Gerät teilen, und die Ergebnisse beliebig vieler Geräte lassen sich einsammeln.\nDie Nutzungsart lässt sich jederzeit in den Einstellungen ändern.\n\nSO LÄUFT ES IN DER KLASSE\n1. Die Lehrkraft legt im Lehrkraftbereich eine Klasse an und zeigt den Klassen-Code.\n2. Die Schülerinnen und Schüler legen ihr Profil an und treten der Klasse per Scan bei.\n3. Sie üben in ihrem Tempo und auf ihrer Stufe.\n4. Zur Abgabe zeigen sie ihren Abgabe-Code – teilen sich mehrere ein Gerät, wechseln die Codes aller Profile automatisch.\n5. Die Lehrkraft scannt die Codes nacheinander mit der Kamera ein und sieht danach jedes Kind und jedes Thema auf einen Blick: wie viele Sterne, wo es hakt, welche Stationen der Klasse schwerfallen – auch als CSV-Datei.\nAlles läuft ohne Internet und ohne Konten, direkt von Bildschirm zu Kamera. Ohne Kamera lassen sich die Codes auch als Text weitergeben.\n\nJedes Profil schützt ein eigenes Passwort – und das muss sicher sein. Die Regeln dazu lernen die Kinder im Baustein „Sichere Passwörter“.\n\nDATENSCHUTZ\nKeine Werbung, kein Tracking, keine Konten beim Anbieter, kein Internet nötig. Alle Daten bleiben auf dem Gerät. Ergebnisse wandern nur per QR-Code direkt von Bildschirm zu Kamera.\n\nFÜR LEHRKRÄFTE\nDie Themen orientieren sich am Kerncurriculum Informatik für den Sekundarbereich I in Niedersachsen. Ideal für Vertretungsstunden, Freiarbeit, Wochenplan und zum Wiederholen.\n\nDeutsch und Englisch, helles und dunkles Design, große Schrift und Vorlesefunktion.\n\nEinmal kaufen, alles enthalten – keine In-App-Käufe, kein Abo.",
+  "fileSizeBytes": "5089280",
+  "formattedPrice": "4,99 €",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/d3/e4/4fd3e46c-8a1c-7370-b085-4fdaded0e921/01-home.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/44/14/7c441415-82ae-c7c6-ba25-0f8239319e38/02-pc.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/7d/46/7c7d4677-fd25-9d81-e9dc-24ce176b733d/03-sort.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/53/b8/eb53b844-6b34-d045-b59d-aa9d917029fb/04-pw.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/3f/68/fa3f680b-dda5-8429-e23c-c4fe122e26c6/05-caesar.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/9c/ea/6a9cea66-66f7-b050-a7ff-e09d9d1e7cd5/06-maze.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/a8/5a/40a85aef-6519-3485-1c19-7547e38b9506/07-levels.jpg/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/26/c8/7926c866-9b87-ed29-62b9-57807aa4fdf2/08-teacher.jpg/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/bd/af/19bdaf56-5f26-61bf-0969-f74a60df246e/01-home.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/f3/b8/d3f3b8b5-c696-083c-3d17-17be8aef0cc2/02-pc.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/49/d8/1a49d839-9b6d-92e6-f9be-73288552c4c4/03-sort.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/07/56/3b/07563b9e-0025-5448-f53a-bca9384ce841/04-pw.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8a/f7/6d/8af76d1e-d5f1-518f-e72f-443561d2625d/05-caesar.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/1a/fc/af1afc86-8f5c-2881-984d-92b41cfbc12e/06-maze.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/21/86/a821865f-7eb5-c667-1861-826a1efe76e8/07-levels.jpg/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/ba/92/30ba92be-be72-5460-57b2-492b773e65cc/08-teacher.jpg/320x480bb.jpg"
+  ],
+  "trackId": 6839307780,
+  "trackName": "Bit für Bit – Informatik",
+  "version": "2.0.0"
+ },
+ "6840612959": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/60/98/8f60984c-9d07-a825-175a-d2a14e0c3289/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-11-30T20:51:22Z",
+  "description": "Kreuzdame ist der Spielblock für eure Doppelkopf- und Skatrunde. Gewinner antippen, Tacken eintragen, fertig. Bockrunden, Gegenansagen, Geber und die Abrechnung am Ende zählt die App für euch mit. Kein Zettel, kein Kopfrechnen, kein Streit, wer wem wie viel zahlt.\n\nDOPPELKOPF\n• Für 4 bis 6 Spieler, Geber und Aussetzer werden reihum mitgezählt\n• Normalspiel, Solo und Nullspiel mit wenigen Tipps eintragen\n• Gegenansage, Sub und In per ×2-Knopf, Schwarz, Fuchs, Karlchen und Doppelkopf als Zusatztacken\n• Bock und Doppelbock mit Anzeige, wie viele Bockspiele noch offen sind\n• Eigene Bock-Auslöser wie „Herz-Fehl geht durch“\n\nSKAT\n• Für 3 bis 7 Spieler, der Geber und alle weiteren setzen aus\n• Spielwert automatisch: Farbe, Grand oder Null, Spitzen, Hand, Schneider, Schwarz, ouvert\n• Kontra und Re, überreizt, Ramsch und Bockrunden nach euren Regeln\n• Skatliste nach Seeger-Fabian oder als Kasse\n\nSCHNELLES SPIEL\n• Für jedes andere Spiel: Namen eintragen, pro Runde Punkte oder Euro eingeben, die App zählt zusammen\n\nABRECHNUNG UND STATISTIK\n• Laufender Stand wie auf dem Papierblock, mit Verlauf als Grafik\n• „Wer zahlt wem?“ auf einen Blick, mit Höchstbetrag pro Spiel oder pro Abend\n• Ergebnis als Text oder Bild teilen, z. B. per WhatsApp\n• Stand vom letzten Abend als Übertrag weiterführen\n• Statistik über alle Abende: Gewinne, Soli, Re gegen Kontra\n• Spielerprofile mit Foto\n\nEURE HAUSREGELN\n• Tackenwert in Cent, Solo-Faktor, Verdoppeln bis In, Limit, Pflichtsolo und vieles mehr\n• Eigene Zusatztacken und Faktoren anlegen\n• Regelvorlagen speichern, z. B. „Stammtisch“ oder „Familie“, und beim neuen Abend auswählen\n• Regeln pro Abend ändern, ohne die Standardregeln anzufassen\n• Jemand muss früher gehen? Er hört einfach auf, gerechnet wird nur noch unter den Anwesenden\n\nHILFE INKLUSIVE\n• Spielregeln von Doppelkopf und Skat verständlich erklärt, mit Spielwert-Tabelle\n• Beispielabend zum Ausprobieren\n\nPREIS\nEin kompletter Spielabend ist gratis. Danach schaltet die Vollversion alles unbegrenzt frei: einmalig 3,99 €, kein Abo.\n\nDATENSCHUTZ\nAlle Daten bleiben auf deinem Gerät. Kein Konto, keine Werbung, kein Tracking. Mit einer Sicherungsdatei nimmst du deine Abende auf ein neues Handy mit.",
+  "fileSizeBytes": "3979264",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Unterhaltung",
+   "Dienst­programme"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/80/c8/04/80c80474-5745-e835-c78b-664ac061c493/01-start.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/23/dc/1423dc49-1a45-9e5f-791a-18628ad6aa3c/02-stand.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/fb/d3/20fbd39c-29b5-3e96-1f5d-85fd79871d0d/03-eintragen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e4/a7/24/e4a72483-f16c-d338-632b-60650cb1a92b/04-spielblock.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/64/a7/0a/64a70a97-8a66-ec56-8e5c-de745610ef88/05-abrechnung.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/c9/82/52c982d9-87e3-7133-03ce-f42e3e0cd0af/06-skat-eintragen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/b0/51/67b05109-9601-ca24-9284-65a50fb3552e/07-skat-liste.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/8a/0d/578a0d27-d1ad-fd0d-e380-60c1944c7b7f/08-statistik.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/5a/19/e95a192d-d89c-5d28-2ecb-516c50bb1599/09-einstellungen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/5a/c8/385ac8bc-268e-f9df-0c21-f34ac1d29981/10-hilfe.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "DE"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/94/fc/6394fc04-75e2-656b-5139-d1ddb464d565/02-stand.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/a3/ea/08a3eafa-3e25-2d75-27ac-47f33a43fecb/03-eintragen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/77/85/e6778567-f71d-a6ff-d8d0-0e31d81367a1/04-spielblock.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/6f/8b/ce6f8bf2-c92c-528c-a092-cdc2d461a2c1/05-abrechnung.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/db/8f/1adb8f62-e8c3-713a-384f-be469f6f350e/06-skat-eintragen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/06/30/31/063031a9-cf8d-79f0-5b14-a6d6493d38f4/07-skat-liste.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/54/b3/9d/54b39d59-cc8e-5a44-c4a8-eb076068c519/08-statistik.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ce/80/2b/ce802bcc-c4fe-43c4-65bb-e8d430489d0d/09-einstellungen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/b7/8d/67b78de0-8be7-e526-2fd9-47c2643681d8/10-hilfe.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/70/0a/1f700aaf-ce41-9080-ba15-36fe9533ba8b/01-start.png/320x480bb.jpg"
+  ],
+  "trackId": 6840612959,
+  "trackName": "Kreuzdame: Doppelkopf & Skat",
+  "version": "1.0"
+ },
+ "6843651141": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/9b/0e/b49b0ec0-21bd-c6d0-f8e6-156f71bd98e1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-10T21:35:46Z",
+  "description": "Wie lange käme dein Haushalt ohne Einkaufen aus, wenn der Strom ausfällt oder das Leitungswasser? Vorratskammer zeigt es dir auf einen Blick, ruhig und ohne Panikmache.\n\nDEIN VORRATSRAUM\nEin liebevoll gestalteter Raum mit Regalen für Wasser, Lebensmittel, Energie und Licht, Radio, Hausapotheke, Dokumentenmappe und Notfallrucksack. Tippe auf ein Regal und sieh sofort, was da ist und was fehlt. Oben steht, wie viele Tage dein Vorrat reicht und was gerade der Engpass ist.\n\nGERECHNET FÜR DEINEN HAUSHALT\nErwachsene, Kinder, Babys, Hunde und Katzen, 3, 10 oder 14 Tage: Die Mengen richten sich nach den Empfehlungen der Behörden (in Deutschland BBK und BLE, dazu Österreich, Schweiz und USA). Alles als Richtwert, mit Quelle.\n\nSZENARIEN\nWas zählt noch, wenn der Strom weg ist? Nudeln ohne Kocher helfen dann wenig. Die Szenarien Stromausfall, Trinkwasserausfall und Evakuierung zeigen ehrlich, was im Ernstfall wirklich nutzbar ist.\n\nLEBENDER VORRAT\nTrage Chargen mit Mindesthaltbarkeit ein. Die App erinnert dich, bevor etwas abläuft, damit du es aufbrauchst und nachkaufst. So bleibt der Vorrat frisch, ohne dass etwas weggeworfen wird.\n\nEINKAUFSLISTE\nGenau das, was noch fehlt, sortiert nach Bereichen. Im Laden abhaken, zu Hause eintragen, fertig.\n\nKÜCHE, DRAUSSEN, AUTO UND WALD\n• Küche: Einkochen, Kochen ohne Strom, Rezepte aus dem Vorrat\n• Draußen: Feuerstelle, Brennholz-Rechner, Grill, Regentonne, Aggregat\n• Auto: Tank, Starthilfe, Kanister, Notfallbox im Kofferraum\n• Wald: Zelt, Tarp, Wasser finden und aufbereiten, Feuer, mit Hinweisen, was in Deutschland erlaubt ist\n\nZUM MITMACHEN\nKnoten Schritt für Schritt animiert, Feuer aufbauen, Wasserfilter bauen, Kompass einnorden, Herzdruckmassage im richtigen Takt. Dazu Proben mit Abzeichen, etwa ein Wochenende ohne Strom.\n\nHAUSAPOTHEKE\nEin Schrank mit Fächern: Was hineingehört, wofür, und was du regelmäßig prüfen solltest.\n\nFÜR DIE GANZE FAMILIE\nTeile deinen Vorrat per Datei mit deiner Familie, ganz ohne Konto und Server. Drucke Bestands- und Einkaufsliste als PDF aus, als Papier-Backup für den Ernstfall.\n\nPRIVAT\nKein Konto, keine Cloud, keine Werbung, kein Tracking. Deine Daten bleiben auf deinem Gerät.\n\nGRATIS UND VOLLVERSION\nGratis: der Vorratsraum im Normalfall mit Einkaufsliste, Erinnerungen, PDF-Export und Familien-Sync.\nVollversion als Einmalkauf, kein Abo: Küche, Draußen, Auto und Wald, Hausapotheke, alle Szenarien, Anleitungen zum Mitmachen, eigene Artikel und Barcode-Scan.\n\nHinweis: Alle Mengen sind Richtwerte ohne Gewähr. Vorratskammer ist kein Angebot einer Behörde und ersetzt keine ärztliche Beratung.",
+  "fileSizeBytes": "25254912",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Lifestyle",
+   "Dienst­programme"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/86/da/cf86da6a-abfb-9385-375a-c9f9f5545994/01-vorratsraum.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/21/1a/53211a55-218b-5c85-0352-cd1dd2e0b846/02-stromausfall.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9a/8c/7b/9a8c7b45-0f16-8b10-df41-e81b5784492a/03-einkaufsliste.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/ee/90/91ee904e-e9ab-181e-6b61-a76ca06d2c27/04-kueche.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/63/0f/2c630f59-da71-8bcb-077a-99d093eaaaa4/05-draussen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/16/57/90/16579063-37c6-12b0-6bf9-6bfe9997ef4b/06-wald.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1b/d3/54/1bd354d8-112b-f4c0-67ae-6bb71041ac77/07-anleitungen.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/36/c1/f736c10b-8fb1-de28-ab68-341e19cc1d99/08-hausapotheke.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e3/db/84/e3db84b5-0b4b-6b5d-8c7d-95b8397843c4/01-vorratsraum.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/94/35/639435fe-4796-05a3-8590-e5a88de2d01e/02-stromausfall.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fe/de/2c/fede2c64-d808-2a98-001d-882e3b990834/03-einkaufsliste.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/06/06/6c/06066c49-6351-a005-323b-09f4160d4afc/04-kueche.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/89/ba/7f89baa1-c81e-7600-ad5e-eebec5c51c45/05-draussen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8d/b8/c5/8db8c558-ce28-f94b-0a40-96b244c5c864/06-wald.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/b3/ca/b2b3cae8-bff6-75ef-42c0-68d12ff33e92/07-anleitungen.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0d/60/14/0d6014a6-b21b-62af-4876-cfd2bb7af083/08-hausapotheke.png/320x480bb.jpg"
+  ],
+  "trackId": 6843651141,
+  "trackName": "Vorratskammer: Notvorrat",
+  "version": "1.0"
+ },
+ "6844124661": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/21/fe/2621fe14-b3a0-fbb4-41b6-fd8e00e9766e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-09T15:01:35Z",
+  "description": "Haufenalarm ist ein entspanntes Logikspiel für zwischendurch: Unter dem Herbstlaub im Park verstecken sich Hundehaufen. Die Zahlen auf den aufgedeckten Feldern verraten, wie viele davon in den acht Nachbarfeldern liegen. Kombiniere geschickt, markiere verdächtige Stellen und finde alle sicheren Felder, ohne hineinzutreten.\n\nDER ERSTE ZUG IST SICHER\nDein erster Tipp trifft nie einen Haufen und öffnet direkt einen freien Bereich. Im Modus „Ohne Raten“ ist jedes Spielfeld vollständig logisch lösbar.\n\nFÜNF THEMENWELTEN\n• Haufenalarm: Hundehaufen unter Herbstlaub\n• Igelretter: Lass die schlafenden Igel in Ruhe\n• Fossilienforscher: Empfindliche Funde im Sand\n• Schatzdetektive: Schatzkisten am Strand\n• Maulwurf-Alarm: Gänge unter der Wiese\n\nSPIELMODI\n• Einzelspiel in drei Schwierigkeiten: 9 × 9, 16 × 16 und 30 × 16\n• Tagesrätsel: jeden Tag ein neues, logisch lösbares Feld\n• Duell: zu zweit an einem Gerät, wer sammelt mehr Punkte?\n• Team: gemeinsam spielen und Fehler zusammen zählen\n\nKOMFORT\n• Markieren per Werkzeug oder durch langes Drücken\n• Zahlenfeld erneut antippen, um die Nachbarn schnell zu öffnen\n• Tipps, wenn du feststeckst\n• Drei Aufdeckmodi: Klassisch, Begrenzt und Einzelfeld\n• Dunkelmodus, hoher Kontrast und einstellbare Feldgröße\n• Lokale Bestzeiten\n• Deutsch und Englisch\n\nFAIR UND RUHIG\nOhne Werbung, ohne Anmeldung, ohne Tracking. Haufenalarm funktioniert komplett offline, und deine Spielstände bleiben auf deinem Gerät.",
+  "fileSizeBytes": "2209792",
+  "formattedPrice": "Gratis",
+  "genres": [
+   "Spiele",
+   "Strategie",
+   "Quiz- und Denkspiele"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f7/57/32/f757328e-b4d1-e5ac-c42d-f8c8dc05cb34/01-park.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/ae/d6/50aed6d5-657b-2234-427c-ced20a6a7e39/02-hedgehog.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b6/7b/26/b67b268d-0be0-e724-1676-54e864da8c88/03-duel.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/07/ea/b007ea93-3143-b006-52d4-f5897c95f74b/04-daily.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0d/3d/b7/0d3db7fb-f6e0-14cf-cdc2-35177c29fba4/05-dark-won.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/69/0f/c9690fec-65a4-e210-97d0-608f7c66f3dc/06-settings-hint.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/07/be/7c07be9e-70a4-7b19-2f44-2347f2a4569f/01-park.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/39/68/8f396836-49ce-fe77-9320-98c5da9f04d1/02-hedgehog.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/ed/5d/7fed5d97-48bc-6b3e-2e81-7c2c1685b023/03-duel.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/6b/4d/7e6b4dd1-7217-0096-2eb1-796d6bff1c38/04-daily.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fe/73/67/fe7367e0-030e-841a-ca9e-ab7d23fe0d56/05-dark-won.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/01/00/eb01001f-cb16-0047-e997-060819a06b57/06-settings-hint.png/320x480bb.jpg"
+  ],
+  "trackId": 6844124661,
+  "trackName": "Haufenalarm",
+  "version": "1.0"
+ },
+ "6847498471": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e3/04/4b/e3044bfc-a2d4-da37-dd35-7b95669bd5c9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-17T17:48:30Z",
+  "description": "Die Schulversion des Waagemodells: alle Funktionen, kein In-App-Kauf, keine Werbung, kein Konto. Gemacht für Schul-iPads, die über Apple School Manager verwaltet werden.\n\nWarum darf man auf beiden Seiten 3 abziehen? Am Waagemodell sieht man es: Eine Gleichung ist eine Waage im Gleichgewicht. Was die Schülerinnen und Schüler an der Waage tun, steht gleichzeitig als Äquivalenzumformung in mathematischer Schreibweise daneben.\n\nLERNPFADE – SELBSTSTÄNDIG ÜBEN\nZwei Lernpfade mit 20 Stationen, in der Reihenfolge des Schulbuchs: vom Lösen durch Probieren über Äquivalenzumformungen bis zu Klammern, Sonderfällen und Sachaufgaben – bei den Gleichungssystemen vom Lösungspaar über Gleichsetzungs-, Einsetzungs- und Additionsverfahren bis zur Sachaufgabe. Jede Station beginnt mit Merkkasten und Beispiel und zeigt nur die Werkzeuge, die gerade gebraucht werden. Gestufte Tipps helfen weiter, die Lösung gibt es erst nach einem eigenen Versuch. Jeder Pfad endet mit einem Abschlusstest.\n\nGLEICHUNGEN LÖSEN – FREI AN DER WAAGE\n• Kugeln und x-Blöcke auf die Schalen legen und wegnehmen – im geführten Modus ändern sich beide Seiten gleich\n• Haufen mit Finger oder Stift einkreisen: So wird das Teilen durch 3 sichtbar\n• Im klassischen Modus kippt die Waage, wenn nur eine Seite verändert wird – aus der Gleichung wird eine Ungleichung\n• Jede Umformung wird notiert („| − 2“, „| : 3“)\n• Zufallsaufgaben in vier Stufen, eigene Gleichungen eintippen (z. B. 2(x + 3) = 4x − 2)\n• Lösung mit dem Regler ausprobieren, Probe in der Ausgangsgleichung\n\nLINEARE GLEICHUNGSSYSTEME MIT ZWEI WAAGEN\nEinsetzen, Gleichsetzen und Addieren werden an zwei Waagen anschaulich – und gleichzeitig symbolisch mitgeschrieben.\n\nFÜR DEN UNTERRICHT\n• Präsentationsmodus für Beamer und digitale Tafel\n• Arbeitsblätter als PDF (mit und ohne Lösung) zum Teilen, Speichern und Drucken\n• Übersicht typischer Stolperstellen einer Sitzung\n• Sachkontexte Marktstand und Streichhölzer\n• Hinweise fragend oder direkt\n• Drei Waagen-Stile: Comic, klassisch, realistische Laborwaage\n• Antikugeln für negative Zahlen und ein Kalkül-Modus für den Übergang zum formalen Rechnen\n\nFÜR SCHULTRÄGER UND IT\n• Einmaliger Kaufpreis, kein Abo, kein In-App-Kauf – alles ist sofort freigeschaltet\n• Über Apple School Manager erhältlich, mit 50 % Bildungsrabatt ab 20 Lizenzen\n• Kein Konto, keine Werbung, keine Datensammlung, keine Netzwerkverbindungen\n• Funktioniert vollständig offline; Lernfortschritt und Einstellungen bleiben auf dem Gerät\n\nLehrkräfte, die die App auf dem eigenen Gerät nutzen, finden dieselbe App als „Waagemodell – Gleichungen“: kostenlos zum Üben, mit Vollversion als einmaligem Kauf.\n\nEntwickelt von einem Fachseminarleiter Mathematik für den Unterricht der Sekundarstufe I. Deutsch und Englisch – umschaltbar direkt auf der Startseite.",
+  "fileSizeBytes": "2673664",
+  "formattedPrice": "7,99 €",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/da/e6/c2/dae6c2f1-54ec-16ff-4a6e-5c8b562c96b2/01.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/d8/80/b9d880ce-abcb-a9b1-8762-e98df2b8d73f/02.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/4f/0d/fd4f0d1d-5beb-089b-d562-b97c89b54e0c/03.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/31/fb/7c31fb62-7960-2943-ac12-b27ad5f05bed/04.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/20/40/122040fa-20f8-e03c-a254-e034ef8dda3d/05.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/be/eb/b4beeb16-c487-8317-6624-a710ccf67f08/06.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b4/33/e0/b433e0a8-9179-eec8-49ba-add01daeabf5/07.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/19/02/50190259-2767-15e8-54f3-7f8d82aa2e05/08.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/f6/6d/d3f66d34-f159-32c2-b594-cd795502d08c/01.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/53/06/535306bb-b3e3-dca9-f4ae-42399b2bc8ae/02.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/fa/40/a8fa4094-c74f-914a-4f7a-5b4149bdd104/03.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/fb/b1/57fbb1aa-573d-3ae1-6775-6360ea39f634/04.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/60/dc/e160dca9-f19c-f890-f9ca-63262880bb0a/05.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f9/f5/15/f9f51502-193b-0b48-4fdd-3f7a838d1f62/06.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1e/35/4b/1e354b8f-9313-f5a1-f3f9-09dcd507dddd/07.png/320x480bb.jpg"
+  ],
+  "trackId": 6847498471,
+  "trackName": "Waagemodell Schule",
+  "version": "1.0"
+ },
+ "6848314473": {
+  "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/20/4a/22204a05-b614-6957-76ce-df66b17a7a0c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/512x512bb.jpg",
+  "contentAdvisoryRating": "4+",
+  "currentVersionReleaseDate": "2026-12-18T17:29:27Z",
+  "description": "Die Schulversion von MathFunctions Explorer: alle Funktionen zum einmaligen Preis, ohne In-App-Kauf und ohne Pro-Hinweise. Damit lässt sich die App über Apple School Manager mit Bildungsrabatt in größerer Zahl erwerben und auf verwalteten iPads verteilen.\n\nAm Regler ziehen und zusehen, wie sich die Kurve verändert: Die App macht sichtbar, was die Parameter einer Funktionsgleichung mit ihrem Graphen machen. Für den Mathematikunterricht von Klasse 7 bis 13.\n\nLERNPFADE – SELBSTSTÄNDIG LERNEN\nVier Lernpfade führen Schritt für Schritt durch lineare, quadratische, Exponential- und trigonometrische Funktionen – in der Reihenfolge, die man aus dem Schulbuch kennt. Jeder Schritt hat vier Phasen:\n• Vermuten: erst eine Vermutung, dann ausprobieren\n• Entdecken: Aufträge direkt am Graphen lösen\n• Merken: das Wichtigste im Merkkasten\n• Üben: kurzer Test mit Rückmeldung\nTypische Denkfehler werden erkannt und erklärt.\n\nFREIER EXPLORER\n• Neun Funktionsklassen: linear, quadratisch (drei Darstellungsformen), ganzrational, exponentiell, Logarithmus, Sinus und Tangens, Wurzel, Betrag, gebrochenrational\n• Regler und Zahlenfeld für jeden Parameter – auch Brüche wie 3/4 oder π/2\n• Nullstellen, Scheitelpunkt, Achsenabschnitt, Asymptote und Wendepunkt\n• Ableitung, Tangente und Sekante mit Steigungsdreieck\n• Zweite Kurve g(x) mit berechneten Schnittpunkten\n• Wertetabelle mit Differenzen und Quotienten, neben dem Graphen auf dem iPad\n• x-Achse in π-Schritten, Spur, Vergleichskurve, Vollbild und Beamer-Modus\n\nÜBEN UND PRÜFEN\n• Zuordnen, Nachbauen, Wettkampf und Fehlersuche\n• Adaptives Training und Prüfungstraining mit Zeitbegrenzung\n\nFÜR LEHRKRÄFTE\n• Eigene Quizze aus sechs Aufgabentypen, weiterzugeben per Code oder QR-Code\n• Arbeitsblätter und separate Lösungsblätter als PDF\n• Ergebniscode aus dem Lernpfad: Schülerinnen und Schüler zeigen ihren Stand – ohne Konto, ohne Server\n\nDATENSCHUTZ FÜR DIE SCHULE\nKeine Anmeldung, keine Werbung, kein Tracking, keine Server, keine Netzwerkverbindung. Alles bleibt auf dem Gerät; es entstehen keine Schülerdaten außerhalb des iPads. Nach der Installation funktioniert die App vollständig offline.\n\nFragen, Fehler und Wünsche aus dem Unterricht: smaehlmann.appdev@gmail.com",
+  "fileSizeBytes": "2089984",
+  "formattedPrice": "7,99 €",
+  "genres": [
+   "Bildung"
+  ],
+  "ipadScreenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/57/3d/ae/573daeb9-6b8f-77c0-9040-02a5d33090bc/01-home.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/04/ee/0204eec4-0f92-b0db-0f71-f6a046b0fe8e/02-lesson.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/ae/cf/8faecf9f-cf5d-f387-babc-55c91129a2a2/03-calculus.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/eb/bf/f2ebbf67-cf5f-e5f3-8534-7a461cf8b290/04-table.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/01/2e/ec012e08-0642-ad66-1b06-81b601ff42bc/05-trap.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/0e/96/a40e9651-74c5-25f3-6a82-b534f8eb3cdb/06-code.png/360x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e0/aa/c3/e0aac398-dacc-7877-92d2-03e8db9e6a00/07-trigDark.png/360x480bb.jpg"
+  ],
+  "languageCodesISO2A": [
+   "EN"
+  ],
+  "minimumOsVersion": "15.0",
+  "screenshotUrls": [
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/81/6a/7f/816a7fc9-5204-1445-57e6-476eb3fe33ea/01-home.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/dc/8d/8c/dc8d8c44-e63e-1218-f4e9-01893ed2cf94/02-lesson.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/ec/bb/aeecbb83-d14d-5158-7993-e972d6340544/03-calculus.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/2a/cc/402acce7-1332-1010-7c46-7cba634b557e/04-table.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/b0/a9/1db0a9bc-86f8-d684-8f06-11bf11a7a2d6/05-trap.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0e/a2/f8/0ea2f831-3bd5-8a59-7cd6-657353b95e36/06-code.png/320x480bb.jpg",
+   "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/a3/a4/8aa3a404-ec33-fcb4-7c25-893ac1d0c721/07-trigDark.png/320x480bb.jpg"
+  ],
+  "trackId": 6848314473,
+  "trackName": "MathFunctions Explorer Schule",
+  "version": "1.0"
+ }
+}
