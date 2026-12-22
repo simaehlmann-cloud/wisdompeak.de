@@ -41,10 +41,11 @@ Apps hier nur **verschlüsselt** (`*.enc`) und werden nach Eingabe des Passworts
 **Passwort und App-Quelltext nie ins Repo, in Commits oder Pull Requests schreiben.** Die Dateien sind
 öffentlich abrufbar, der Schutz ist also nur so stark wie das Passwort.
 
-1. Repo der App neben dieses Repo klonen (Bit für Bit: `../informatik`).
+1. Repos der Apps neben dieses Repo klonen (Ordnernamen siehe `repo` in `werkzeuge/schueler-apps.json`,
+   z. B. `../informatik` für Bit für Bit, `../gleichungen` für Waagemodell).
 2. Bei neuen Apps: Eintrag in `werkzeuge/schueler-apps.json` ergänzen.
 3. `python3 werkzeuge/schueler-apps.py` ausführen und das Passwort eingeben.
 
-Der Lauf verschlüsselt alles neu; danach muss sich jeder einmal neu anmelden (der Fortschritt bleibt).
-Für ein neues Passwort dieselben Schritte mit dem neuen Passwort ausführen. Ältere Fassungen bleiben in
+Solange das Passwort gleich bleibt, muss sich niemand neu anmelden. Passwort wechseln: Schritt 3 mit
+`--neues-passwort`; danach gibt jeder einmal das neue ein (der Fortschritt bleibt). Ältere Fassungen bleiben in
 der Git-Historie und lassen sich weiter mit dem alten Passwort öffnen.

@@ -5,20 +5,167 @@
   "tag": "Informatik · Klasse 9 und 10",
   "text": "12 Themen, 48 Stationen, drei Stufen: Informatik selbstständig und in kleinen Schritten.",
   "icon": "../apps/bit-fuer-bit/icon.jpg",
-  "quelle": "../informatik/www",
+  "repo": "../informatik",
+  "ordner": "www",
   "ersetzen": [
-   {"datei": "js/app.js",
+   {
+    "datei": "www/js/app.js",
     "alt": "const legalHref = name => name + (LANG === 'en' ? '-en' : '') + '.html';",
-    "neu": "const legalHref = name => name === 'lizenzen' ? 'https://simaehlmann-cloud.github.io/rechtliches/bit-fuer-bit/lizenzen' + (LANG === 'en' ? '-en' : '') + '.html' : '../../' + name + '.html' + (name === 'datenschutz' ? '#schuelerbereich' : '');"},
-   {"datei": "js/app.js",
+    "neu": "const legalHref = name => name === 'lizenzen' ? 'https://simaehlmann-cloud.github.io/rechtliches/bit-fuer-bit/lizenzen' + (LANG === 'en' ? '-en' : '') + '.html' : '../../' + name + '.html' + (name === 'datenschutz' ? '#schuelerbereich' : '');"
+   },
+   {
+    "datei": "www/js/app.js",
     "alt": "h('button', { class: 'linkish', onclick: openAbout }, t('about')),",
-    "neu": "h('a', { href: '../' }, LANG === 'en' ? 'Student area' : 'Zum Schülerbereich'), h('button', { class: 'linkish', onclick: openAbout }, t('about')),"},
-   {"datei": "js/i18n.js",
+    "neu": "h('a', { href: '../' }, LANG === 'en' ? 'Student area' : 'Zum Schülerbereich'), h('button', { class: 'linkish', onclick: openAbout }, t('about')),"
+   },
+   {
+    "datei": "www/js/i18n.js",
     "alt": "Offline nutzbar · kein Konto · keine Werbung · alles bleibt auf diesem Gerät",
-    "neu": "Kein Konto · keine Werbung · dein Fortschritt bleibt in diesem Browser"},
-   {"datei": "js/i18n.js",
+    "neu": "Kein Konto · keine Werbung · dein Fortschritt bleibt in diesem Browser"
+   },
+   {
+    "datei": "www/js/i18n.js",
     "alt": "Works offline · no account · no ads · everything stays on this device",
-    "neu": "No account · no ads · your progress stays in this browser"}
+    "neu": "No account · no ads · your progress stays in this browser"
+   }
+  ]
+ },
+ {
+  "slug": "mathfunctions",
+  "name": "MathFunctions Explorer",
+  "tag": "Mathematik · Klasse 7 bis 13",
+  "text": "Am Regler ziehen und sehen, wie Parameter den Graphen einer Funktion verändern. Mit Lernpfaden und Quiz.",
+  "icon": "../apps/mathfunctions/icon.jpg",
+  "repo": "../mathfunctions-explorer",
+  "ordner": ".",
+  "ersetzen": [
+   {
+    "datei": "js/licence.js",
+    "alt": "const EDITION = 'standard';",
+    "neu": "const EDITION = 'schule';"
+   },
+   {
+    "datei": "js/app.js",
+    "alt": "function registerServiceWorker() {\n",
+    "neu": "function registerServiceWorker() {\n  return; // Schülerbereich: kein eigener Zwischenspeicher\n"
+   },
+   {
+    "datei": "index.html",
+    "alt": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:;\n               connect-src 'self'; manifest-src 'self'; worker-src 'self';",
+    "neu": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' blob: data:;"
+   },
+   {
+    "datei": "index.html",
+    "alt": "<p class=\"home-legal\">\n      <a href=\"impressum.html\"",
+    "neu": "<p class=\"home-legal\">\n      <a href=\"../\">Zum Schülerbereich</a> ·\n      <a href=\"impressum.html\""
+   },
+   {
+    "datei": "index.html",
+    "alt": "href=\"impressum.html\"",
+    "neu": "href=\"../../impressum.html\"",
+    "anzahl": 2
+   },
+   {
+    "datei": "index.html",
+    "alt": "href=\"datenschutz.html\"",
+    "neu": "href=\"../../datenschutz.html#schuelerbereich\"",
+    "anzahl": 2
+   },
+   {
+    "datei": "index.html",
+    "alt": "href=\"ueber.html\"",
+    "neu": "href=\"https://simaehlmann-cloud.github.io/rechtliches/mathfunctions/ueber.html\""
+   },
+   {
+    "datei": "index.html",
+    "alt": "<img src=\"icons/icon-192.png\"",
+    "neu": "<img src=\"../../apps/mathfunctions/icon.jpg\""
+   }
+  ]
+ },
+ {
+  "slug": "waagemodell",
+  "name": "Waagemodell",
+  "tag": "Mathematik · Gleichungen",
+  "text": "Gleichungen und Gleichungssysteme an der Waage lösen, frei oder Schritt für Schritt im Lernpfad.",
+  "icon": "../apps/waagemodell/icon.jpg",
+  "repo": "../gleichungen",
+  "ordner": "dist",
+  "bauen": [
+   "npm ci --silent",
+   "npm run build --silent"
+  ],
+  "ersetzen": [
+   {
+    "datei": "src/components/Startseite.jsx",
+    "alt": "    <div className=\"startseite\">\n",
+    "neu": "    <div className=\"startseite\">\n      <p style={{ margin: \"0 0 8px\" }}><a href=\"../\" style={{ color: C.xDark }}>{tr(\"‹ Zum Schülerbereich\", \"‹ Student area\")}</a></p>\n"
+   },
+   {
+    "datei": "src/components/Startseite.jsx",
+    "alt": "src={`./${seite}${en ? \"-en\" : \"\"}.html`}",
+    "neu": "src={`../../${seite}.html${seite === \"datenschutz\" ? \"#schuelerbereich\" : \"\"}`}"
+   }
+  ]
+ },
+ {
+  "slug": "haufenalarm",
+  "name": "Haufenalarm",
+  "tag": "Logikspiel · für zwischendurch",
+  "text": "Finde die Hundehaufen unter dem Herbstlaub. Allein, im Duell oder im Team.",
+  "icon": "../apps/haufenalarm/icon.jpg",
+  "repo": "../haufenalarm",
+  "ordner": "www",
+  "bauen": [
+   "npx --yes esbuild@0.25.12 www/generator.js --bundle --format=iife --charset=utf8 --log-level=warning --outfile=www/generator.txt",
+   "npx --yes esbuild@0.25.12 www/app.js --bundle --format=esm --charset=utf8 --log-level=warning --loader:.txt=text --allow-overwrite --outfile=www/app.js"
+  ],
+  "ersetzen": [
+   {
+    "datei": "www/app.js",
+    "alt": "from './engine.js';",
+    "neu": "from './engine.js';import GENERATOR from './generator.txt';"
+   },
+   {
+    "datei": "www/app.js",
+    "alt": "new Worker('./generator.js',{type:'module'})",
+    "neu": "new Worker(URL.createObjectURL(new Blob([GENERATOR],{type:'text/javascript'})))"
+   },
+   {
+    "datei": "www/app.js",
+    "alt": "async function registerUpdates(){",
+    "neu": "async function registerUpdates(){return;"
+   },
+   {
+    "datei": "www/app.js",
+    "alt": "tr('datenschutz.html','datenschutz-en.html')",
+    "neu": "'../../datenschutz.html#schuelerbereich'"
+   },
+   {
+    "datei": "www/app.js",
+    "alt": "tr('impressum.html','impressum-en.html')",
+    "neu": "'../../impressum.html'"
+   },
+   {
+    "datei": "www/index.html",
+    "alt": "<div class=\"legal\">",
+    "neu": "<div class=\"legal\"><a href=\"../\">Zum Schülerbereich</a> · "
+   },
+   {
+    "datei": "www/app.js",
+    "alt": " · Offline spielbar",
+    "neu": ""
+   },
+   {
+    "datei": "www/app.js",
+    "alt": " · Play offline",
+    "neu": ""
+   },
+   {
+    "datei": "www/index.html",
+    "alt": " · Offline spielbar",
+    "neu": ""
+   }
   ]
  }
 ]
