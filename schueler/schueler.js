@@ -2,7 +2,7 @@
 // Gemerkt wird nur der abgeleitete Schlüssel (nicht das Passwort), bis man sich abmeldet.
 window.Schueler = (() => {
   'use strict';
-  const MERKER = 'wisdompeak.schueler';
+  const MERKER = 'wisdompeak.schueler', ZIEL = 'wisdompeak.schueler.ziel';
   const wurzel = new URL('.', document.currentScript.src);
   const b64 = { zu: b => btoa(String.fromCharCode(...new Uint8Array(b))), von: s => Uint8Array.from(atob(s), c => c.charCodeAt(0)) };
 
@@ -35,7 +35,11 @@ window.Schueler = (() => {
   }
 
   async function starteApp(slug) {
-    const zurAnmeldung = () => location.replace(new URL('?app=' + slug, wurzel));
+    // Aufgaben-Links (?eq=… oder #…) sollen die Anmeldung überstehen
+    const zurAnmeldung = () => {
+      try { sessionStorage.setItem(ZIEL, slug + '/' + location.search + location.hash); } catch (e) { /* dann ohne Aufgabe */ }
+      location.replace(new URL('?app=' + slug, wurzel));
+    };
     const schluessel = speicher.lies();
     if (!schluessel) return zurAnmeldung();
     let seite;
@@ -54,7 +58,12 @@ window.Schueler = (() => {
     const ziel = new URLSearchParams(location.search).get('app');
 
     function zeige(kacheln, direkt) {
-      if (direkt && kacheln.some(k => k.slug === ziel)) { location.replace(new URL(ziel + '/', wurzel)); return; }
+      if (direkt && kacheln.some(k => k.slug === ziel)) {
+        let pfad = ziel + '/';
+        try { const g = sessionStorage.getItem(ZIEL) || ''; sessionStorage.removeItem(ZIEL); if (g.startsWith(pfad)) pfad = g; } catch (e) { /* Startseite der App */ }
+        location.replace(new URL(pfad, wurzel));
+        return;
+      }
       const el = (tag, attr, ...kinder) => { const x = Object.assign(document.createElement(tag), attr); x.append(...kinder); return x; };
       $('kacheln').replaceChildren(...kacheln.map(k => el('a', { className: 'app kachel', href: k.slug + '/' },
         el('img', { src: k.icon, alt: '', width: 76, height: 76 }),
