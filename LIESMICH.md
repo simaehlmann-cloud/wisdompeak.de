@@ -9,6 +9,7 @@ Homepage von Wisdompeak Apps unter **https://wisdompeak.de/** (GitHub Pages, Dom
 | `impressum.html`, `datenschutz.html` | Impressum und Datenschutzerklärung der Website |
 | `404.html` | Fehlerseite für nicht vorhandene Adressen (Pfade absolut mit `/`) |
 | `apps/<app>/` | Eine Seite pro App (erzeugt, siehe unten) |
+| `schueler/` | Schülerbereich mit Passwort (erzeugt, siehe unten) |
 | `robots.txt`, `sitemap.xml` | Für Suchmaschinen (Sitemap wird erzeugt) |
 | `logo.svg`, `og-image.png`, `apple-touch-icon.png`, `simon.jpg` | Logo, Vorschaubild für geteilte Links, Homescreen-Icon, Foto |
 
@@ -32,3 +33,18 @@ Die App-Seiten hier verlinken diese Rechtstexte absolut (`LEGACY` in `werkzeuge/
 2. Im Repo-Wurzelverzeichnis `python3 werkzeuge/app-seiten.py` ausführen (lädt Beschreibung,
    Screenshots, Icon, Version und Preis aus dem App Store; `--offline` nutzt die gespeicherten Daten).
 3. Bei CSS-Änderungen `style.css?v=N` überall hochzählen (Handy-Cache).
+
+## Schülerbereich (`schueler/…`)
+
+GitHub Pages kann keine Seiten mit Passwort sperren, und dieses Repo ist öffentlich. Deshalb liegen die
+Apps hier nur **verschlüsselt** (`*.enc`) und werden nach Eingabe des Passworts im Browser entschlüsselt.
+**Passwort und App-Quelltext nie ins Repo, in Commits oder Pull Requests schreiben.** Die Dateien sind
+öffentlich abrufbar, der Schutz ist also nur so stark wie das Passwort.
+
+1. Repo der App neben dieses Repo klonen (Bit für Bit: `../informatik`).
+2. Bei neuen Apps: Eintrag in `werkzeuge/schueler-apps.json` ergänzen.
+3. `python3 werkzeuge/schueler-apps.py` ausführen und das Passwort eingeben.
+
+Der Lauf verschlüsselt alles neu; danach muss sich jeder einmal neu anmelden (der Fortschritt bleibt).
+Für ein neues Passwort dieselben Schritte mit dem neuen Passwort ausführen. Ältere Fassungen bleiben in
+der Git-Historie und lassen sich weiter mit dem alten Passwort öffnen.

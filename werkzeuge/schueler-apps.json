@@ -1,0 +1,24 @@
+[
+ {
+  "slug": "bit-fuer-bit",
+  "name": "Bit für Bit",
+  "tag": "Informatik · Klasse 9 und 10",
+  "text": "12 Themen, 48 Stationen, drei Stufen: Informatik selbstständig und in kleinen Schritten.",
+  "icon": "../apps/bit-fuer-bit/icon.jpg",
+  "quelle": "../informatik/www",
+  "ersetzen": [
+   {"datei": "js/app.js",
+    "alt": "const legalHref = name => name + (LANG === 'en' ? '-en' : '') + '.html';",
+    "neu": "const legalHref = name => name === 'lizenzen' ? 'https://simaehlmann-cloud.github.io/rechtliches/bit-fuer-bit/lizenzen' + (LANG === 'en' ? '-en' : '') + '.html' : '../../' + name + '.html' + (name === 'datenschutz' ? '#schuelerbereich' : '');"},
+   {"datei": "js/app.js",
+    "alt": "h('button', { class: 'linkish', onclick: openAbout }, t('about')),",
+    "neu": "h('a', { href: '../' }, LANG === 'en' ? 'Student area' : 'Zum Schülerbereich'), h('button', { class: 'linkish', onclick: openAbout }, t('about')),"},
+   {"datei": "js/i18n.js",
+    "alt": "Offline nutzbar · kein Konto · keine Werbung · alles bleibt auf diesem Gerät",
+    "neu": "Kein Konto · keine Werbung · dein Fortschritt bleibt in diesem Browser"},
+   {"datei": "js/i18n.js",
+    "alt": "Works offline · no account · no ads · everything stays on this device",
+    "neu": "No account · no ads · your progress stays in this browser"}
+  ]
+ }
+]

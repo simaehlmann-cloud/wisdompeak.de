@@ -143,7 +143,7 @@ HEAD = """<!DOCTYPE html>
 <meta name="theme-color" content="#1f2c4d">
 <link rel="icon" href="{up}logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
-<link rel="stylesheet" href="{up}style.css?v=8">
+<link rel="stylesheet" href="{up}style.css?v=9">
 {extra}
 </head>
 <body>
@@ -152,7 +152,7 @@ HEAD = """<!DOCTYPE html>
 NAV = """<header><div class="wrap">
   <a class="logo" href="{up}index.html"><img src="{up}logo.svg" alt="" width="42" height="42">Wisdompeak Apps</a>
   <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
-  <nav id="nav"><a href="{up}index.html#apps">Meine Apps</a><a href="{up}index.html#schulen">Für Schulen</a><a href="{up}index.html#youtube">YouTube</a><a href="{up}index.html#ueber-mich">Über mich</a><a href="{up}index.html#kontakt">Kontakt</a></nav>
+  <nav id="nav"><a href="{up}index.html#apps">Meine Apps</a><a href="{up}index.html#schulen">Für Schulen</a><a href="{up}schueler/">Schülerbereich</a><a href="{up}index.html#youtube">YouTube</a><a href="{up}index.html#ueber-mich">Über mich</a><a href="{up}index.html#kontakt">Kontakt</a></nav>
 </div></header>
 """
 
