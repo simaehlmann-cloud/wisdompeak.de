@@ -13,6 +13,7 @@ Aufruf im Repo-Wurzelverzeichnis:
 
 Danach die Änderungen prüfen und committen.
 """
+import hashlib
 import html
 import json
 import os
@@ -67,6 +68,12 @@ def download(url, path, offline):
         return
     with open(path, "wb") as f:
         f.write(fetch(url))
+
+
+def versioned(slug, name):
+    """Dateiname mit Prüfsumme (icon.jpg?v=1a2b3c4d), damit Browser neue Bilder sofort laden."""
+    with open(os.path.join(ROOT, "apps", slug, name), "rb") as f:
+        return f"{name}?v={hashlib.md5(f.read()).hexdigest()[:8]}"
 
 
 def load_spelling():
@@ -193,11 +200,11 @@ def app_page(a, s, shots, school=None):
     schoolnote = (f'<p class="schoolnote">Die Schulversion ({e(sp)}) enthält alle Funktionen ohne In-App-Käufe und lässt sich über Apple School Manager auf Schul-iPads verteilen.</p>'
                   if a.get("school") else "")
     shot_html = "".join(
-        f'<img src="{f}" alt="Screenshot {i + 1} von {e(a["name"])}" loading="lazy" width="{w}" height="{h}">'
+        f'<img src="{versioned(a["slug"], f)}" alt="Screenshot {i + 1} von {e(a["name"])}" loading="lazy" width="{w}" height="{h}">'
         for i, (f, w, h) in enumerate(shots))
     body = f"""<main>
 <section class="apphero"><div class="wrap">
-  <img class="appicon" src="icon.jpg" alt="" width="140" height="140">
+  <img class="appicon" src="{versioned(a["slug"], "icon.jpg")}" alt="" width="140" height="140">
   <div>
     <p class="crumb"><a href="{up}index.html#apps">Alle Apps</a> · {e(CATS[a["cat"]])}</p>
     <h1>{e(a["name"])}</h1>
@@ -252,7 +259,7 @@ def card(a, s, school=None):
         links.append(f'<a class="sb gp" href="{GP.format(a["play"])}"><svg class="si" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg>Google Play</a>')
     cats = " ".join([a["cat"]] + a.get("also", []))
     return (f'<article class="app" data-cat="{cats}">'
-            f'<a href="apps/{a["slug"]}/" tabindex="-1" aria-hidden="true"><img src="apps/{a["slug"]}/icon.jpg" alt="" loading="lazy" width="76" height="76"></a>'
+            f'<a href="apps/{a["slug"]}/" tabindex="-1" aria-hidden="true"><img src="apps/{a["slug"]}/{versioned(a["slug"], "icon.jpg")}" alt="" loading="lazy" width="76" height="76"></a>'
             f'<div><h3><a class="plain" href="apps/{a["slug"]}/">{e(a["name"])}</a></h3>'
             f'<span class="tag">{e(CATS[a["cat"]])} · {e(price)}</span><p>{e(a["tagline"])}</p>'
             f'</div><div class="links">{"".join(links)}</div></article>')
@@ -260,7 +267,7 @@ def card(a, s, school=None):
 
 def school_card(a, s, sch):
     disc = '<span class="disc">Bildungsrabatt ab 20 Lizenzen</span>' if a.get("edu_discount") else ""
-    return (f'<article class="school"><img src="apps/{a["slug"]}/icon.jpg" alt="" loading="lazy" width="64" height="64">'
+    return (f'<article class="school"><img src="apps/{a["slug"]}/{versioned(a["slug"], "icon.jpg")}" alt="" loading="lazy" width="64" height="64">'
             f'<div><h3>{e(sch.get("trackName") or a["name"])}</h3>'
             f'<p class="price"><b>{e(sch.get("formattedPrice") or "")}</b> einmalig · alle Funktionen · keine In-App-Käufe</p>{disc}'
             f'<p>{e(a["tagline"])}</p>'
@@ -332,7 +339,7 @@ def main():
         if a.get("school") and store.get(str(a["school"])):
             schools.append(school_card(a, s, store[str(a["school"])]))
         if len(wall) < 16:
-            wall.append(f'<a href="apps/{a["slug"]}/" aria-label="{e(a["name"])}"><img src="apps/{a["slug"]}/icon.jpg" alt="" width="128" height="128"></a>')
+            wall.append(f'<a href="apps/{a["slug"]}/" aria-label="{e(a["name"])}"><img src="apps/{a["slug"]}/{versioned(a["slug"], "icon.jpg")}" alt="" width="128" height="128"></a>')
     idx = os.path.join(ROOT, "index.html")
     with open(idx, encoding="utf-8") as f:
         t = f.read()
